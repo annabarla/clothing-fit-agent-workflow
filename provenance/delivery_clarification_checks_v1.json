@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-04",
+  "scope": "Documentation-only clarification after first publication; no inference, scoring or policy changes",
+  "previous_verified_public_commit": "c26a04ecfe493877bcc4fb2d89e5925f6ac28d4f",
+  "previous_public_file_count": 200,
+  "current_revision_uploaded": false,
+  "blackboard_submission_confirmed": false,
+  "student_clarification": "The student stated that Codex is acceptable for this submission; recorded as student clarification, not written professor approval.",
+  "files_to_upload": [
+    "README.md",
+    "docs/decision_history.md",
+    "docs/privacy_and_publication.md",
+    "docs/remaining_work.md",
+    "docs/reproducibility.md",
+    "provenance/README.md",
+    "provenance/delivery_clarification_checks_v1.json",
+    "provenance/publication_manifest.json",
+    "reports/analysis.md",
+    "reports/error_analysis.md"
+  ],
+  "preserved_file_count": 87,
+  "protected_files_unchanged": true,
+  "approved_reflection_sha256": {
+    "reports/reflection.md": "a400b99ad7c3536a781c1cfbde2932f9be9bbb46706b8e4ea07018e5da2675c7",
+    "reports/reflection.pdf": "5b8c35f3d2dac3fa528c8b74c91054181ba8f7b26bbff73a55ee9f21d60ee134"
+  },
+  "prior_documents_backed_up_outside_delivery": true,
+  "empirical_sources": [
+    "results/final_experiment/method_comparison.csv",
+    "results/final_experiment/metrics.json",
+    "results/final_experiment/separate_recomputation_verification.json",
+    "results/engineering_validation/a2_diagnosis_summary.json",
+    "results/engineering_validation/v1_v2_summary.json",
+    "results/manual_review/student_reviews.csv",
+    "provenance/clean_copy_checks.json"
+  ],
+  "runtime_model_calls": 0,
+  "original_metrics_recomputed": false,
+  "checks": {
+    "preservation_hash_comparison": "passed",
+    "packaging": "passed: syntax, current-document links, source/output hashes and excluded-artifact indicators"
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "status": "Source-linked delivery with offline-tested extension; reflection approved by student; publication pending",
+  "status": "Source-linked delivery with student-approved reflection; initial snapshot published; documentation clarification pending upload",
   "original_files_verified_unchanged": 10857,
   "inference_or_scoring_executed": false,
   "original_metrics_recomputed": false,
@@ -156,8 +156,8 @@
     {
       "destination": "README.md",
       "kind": "updated delivery documentation/tool; original source unchanged",
-      "sha256": "7d0f6608ad9659d56a4c6505a3b6894b3e84687dd9293c0f152faf014c880924",
-      "previous_public_sha256": "67477d71260c1fb8d4ebde6fcd41014a9adc05f8df093ab2b902bb80eca6ea9c"
+      "sha256": "0535b43d566e5babe23926710a21050b38d697568ec2d558817c9f4c4d21091c",
+      "previous_public_sha256": "7d0f6608ad9659d56a4c6505a3b6894b3e84687dd9293c0f152faf014c880924"
     },
     {
       "destination": "config/project_B.codex-diagnostic-six-v2.json",
@@ -233,8 +233,8 @@
     {
       "destination": "docs/decision_history.md",
       "kind": "updated delivery documentation/tool; original source unchanged",
-      "sha256": "e9f6f000f7c6dd704203c063035195487ad8915c5d8236b5daf12214c8526780",
-      "previous_public_sha256": "bc76a91c67b2e231490387592218481da1508f7421bf4411c06fc963cf7ce9f2"
+      "sha256": "33825fc247f5f268066ac329d9bdf7c616d8827d4d8112b1d062dae7b3fe6b2a",
+      "previous_public_sha256": "e9f6f000f7c6dd704203c063035195487ad8915c5d8236b5daf12214c8526780"
     },
     {
       "destination": "docs/final_experiment_preparation_authorization.json",
@@ -284,8 +284,8 @@
     {
       "destination": "docs/privacy_and_publication.md",
       "kind": "updated delivery documentation/tool; original source unchanged",
-      "sha256": "32bbfa5635ba55ef2f2344bfb227e3d4bff894a66d4c08a909d49cc5cf75e9b0",
-      "previous_public_sha256": "dea239a23e8a1466404de6b2d99694ee02fd344fad8982b2d0bb8631d543b891"
+      "sha256": "2e377ece1d68a82fe93e9871c96d8aa2f6131d9996e14c93809c792704aee8b5",
+      "previous_public_sha256": "32bbfa5635ba55ef2f2344bfb227e3d4bff894a66d4c08a909d49cc5cf75e9b0"
     },
     {
       "destination": "docs/protocols/README.md",
@@ -336,14 +336,14 @@
     {
       "destination": "docs/remaining_work.md",
       "kind": "updated delivery documentation/tool; original source unchanged",
-      "sha256": "f451a3772a3449ba401b295da3f495b78e1c53bcd22b552f1101e010833382e4",
-      "previous_public_sha256": "3baff2b72f95f1bce8efae567027d15ef490fa6e5a5d50af4f3def07c2f7a72e"
+      "sha256": "9ec2ddd1ba9972543161426fb361f1b1dfb238e4722dbf6ff8c181afc720c76f",
+      "previous_public_sha256": "f451a3772a3449ba401b295da3f495b78e1c53bcd22b552f1101e010833382e4"
     },
     {
       "destination": "docs/reproducibility.md",
       "kind": "updated delivery documentation/tool; original source unchanged",
-      "sha256": "f0b44c5cbb9b3c1965f8591b5fd96a36a8570d5f053933bb2e0c97f532e79443",
-      "previous_public_sha256": "9b5b7afb5f6a1072009565d0a269a6b1d6d675a9f66d4529cc874747aa03dd58"
+      "sha256": "99878c7897340113ba5d961cceac6defb4dcacfce7be976d20524bfad78242ff",
+      "previous_public_sha256": "f0b44c5cbb9b3c1965f8591b5fd96a36a8570d5f053933bb2e0c97f532e79443"
     },
     {
       "destination": "docs/student_codex_authorization.json",
@@ -696,8 +696,8 @@
     {
       "destination": "provenance/README.md",
       "kind": "updated delivery documentation/tool; original source unchanged",
-      "sha256": "f0c3d4af1a3645af110376d4f03be5cb6c07522cfc56b73998df6553477e26bb",
-      "previous_public_sha256": "c2c7b3295e7ddd6de8c5976b75b995cf5ca64e371dbd11e6481e017583502259"
+      "sha256": "f6508e27618b0c32db54a3f5ff6f161a058c74a2e0513bf6138c9b72b7a1a623",
+      "previous_public_sha256": "f0c3d4af1a3645af110376d4f03be5cb6c07522cfc56b73998df6553477e26bb"
     },
     {
       "destination": "provenance/brief_scope_update_checks.json",
@@ -714,6 +714,12 @@
       "destination": "provenance/completion_checks.json",
       "kind": "new delivery extension/documentation",
       "sha256": "2c679492048f885de0cbd2b0d4feac33398d0c9f449ebc3e831b0356541e8cfc"
+    },
+    {
+      "destination": "provenance/delivery_clarification_checks_v1.json",
+      "kind": "updated delivery documentation/tool; original source unchanged",
+      "sha256": "fb3c8e76cdba91fcbeadeee1bd6926812c3676848f2c7e779111b211bc156c2a",
+      "previous_public_sha256": "be4187ab4b0c78d58a7dd6c8d7db0d3c80eac0f6551c365d29e00175f69196ac"
     },
     {
       "destination": "provenance/documentation_sources.json",
@@ -779,14 +785,14 @@
     {
       "destination": "reports/analysis.md",
       "kind": "updated delivery documentation/tool; original source unchanged",
-      "sha256": "4878304718a24c53d2c471eff95669a5adfc9c42559b3a38a055b759aca4eebe",
-      "previous_public_sha256": "3a87301fa77d069beab2d63753e557af23efee7d963f699ba420efe64e336d1c"
+      "sha256": "6dcc538cde228fad1e1f375563419968b425d564f4e459bb5bbe9b31ed408d61",
+      "previous_public_sha256": "4878304718a24c53d2c471eff95669a5adfc9c42559b3a38a055b759aca4eebe"
     },
     {
       "destination": "reports/error_analysis.md",
       "kind": "updated delivery documentation/tool; original source unchanged",
-      "sha256": "f9f6f6b4ca9ba3e8ea707c1c41d87ad9e75c7165fc88181b0f23c309bb9a0278",
-      "previous_public_sha256": "2b82f69b05841d84442e5e861478c2763f9de3b27f4c308177fedd8a17a57e49"
+      "sha256": "b1679cfd04658df62ca701b2c85547e5f2e87388893c7dccde278ee9abf61386",
+      "previous_public_sha256": "f9f6f6b4ca9ba3e8ea707c1c41d87ad9e75c7165fc88181b0f23c309bb9a0278"
     },
     {
       "destination": "reports/manual_review.md",

@@ -20,6 +20,12 @@ The [final protocol](protocols/final_150_protocol.md) freezes the primary sample
 
 The student reviewed saved cards in A/B/C stages with AI-assisted explanations, suggested interpretations and English wording. Earlier assessments were preserved. The portable v0.2 implementation and synthetic examples are later engineering work and do not alter original outcomes. [Manual synthesis](../reports/manual_review.md); [generalisation guide](generalisation.md).
 
+## Submission clarification and publication status — 4 December 2026
+
+The student clarified that Codex is acceptable for this submission. This is recorded as a student-provided clarification; no written professor approval was supplied. It removes Codex acceptability from the current delivery blockers without rewriting the supplied brief, historical authorisations or data-release safeguards. It does not authorise new model calls.
+
+The student published the prepared delivery in four browser uploads and downloaded its first ZIP. A read-only comparison of public commit `c26a04ecfe493877bcc4fb2d89e5925f6ac28d4f` against the local copy found 200 matching files, with no missing, extra or different contents. The current documentation revision was requested afterwards: it clarifies the business decision, verification limits and causal uncertainty, preserving all results and the approved reflection. It must still be uploaded and a matching replacement ZIP downloaded. Successful Blackboard submission has not been confirmed. [Current checklist](remaining_work.md); [revision checks](../provenance/delivery_clarification_checks_v1.json).
+
 ## Activities not established by these records
 
 - A controlled execution of the same main analysis both as a guided workflow and autonomously.

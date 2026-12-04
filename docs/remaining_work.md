@@ -10,14 +10,18 @@
 - [x] Public aggregate projections, initial audit source and provenance records.
 - [x] Complete original/derived-field dictionary, runtime visibility and data/AI/privacy boundaries.
 - [x] Preserved historical plans/issue logs, current decision indexes and an explicit reproduction-level matrix.
+- [x] First complete delivery published to GitHub and checked against the local 200-file copy on 4 December 2026; no missing, extra or different files at commit `c26a04ecfe493877bcc4fb2d89e5925f6ac28d4f`.
+- [x] Student downloaded the first repository ZIP. This predates the current documentation revision.
+- [x] Student clarified on 4 December 2026 that Codex is acceptable for this submission. This is a student statement, not written professor approval or an expansion of data-release permissions.
 
-## Requires student or external decisions
+## Remaining delivery steps
 
-- [ ] Final review of the submission narrative and public contents. The reflection is already student-approved; this does not imply blanket approval of all repository contents.
-- [ ] Resolve any applicable original provider/data-release exception with the course; do not assume approval.
-- [ ] Decide licensing for original code; no third-party dataset/article is relicensed here.
-- [ ] Final public-content review before uploading.
-- [ ] Publish GitHub only on a separate instruction and prepare a ZIP from that same approved repository snapshot.
+- [ ] Review and upload this documentation revision; the existing public snapshot predates it. The approved reflection, original results and student judgements remain unchanged.
+- [ ] Download a replacement ZIP after the revised files are committed, so the submitted archive and repository contain the same version.
+- [ ] Submit the matching repository link and ZIP on Blackboard, or update an earlier submission if the platform permits. An attachment screenshot is not confirmation of successful submission; check the platform receipt.
+- [ ] Optional: choose a licence for original code. No third-party dataset/article is relicensed here.
+
+Codex acceptability is not treated as an unresolved submission blocker following the student's clarification. Historical backend/release records remain intact, and no new inference is authorised. The submission materials have been published under the student's step-by-step actions; this revision does not itself push to GitHub or submit to Blackboard.
 
 ## Conditional exercise in the original brief
 
