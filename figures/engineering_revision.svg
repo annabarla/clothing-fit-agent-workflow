@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1120" height="580" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1120 580" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1120" height="580"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-580)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1120" height="580" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="36" y="525" width="5" height="28" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,49%,47%); fill-rule: evenodd;"/>
+			<text x="55" y="533" style="font-family: Helvetica-Bold; font-size: 25px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,1066) scale(1,-1)">A better interface did not produce better predictions</text>
+			<text x="55" y="505" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,1010) scale(1,-1)">Same six validation cases | v1 preserved | engineering revision, not a population estimate</text>
+			<text x="55" y="387" style="font-family: Helvetica-Bold; font-size: 16px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,774) scale(1,-1)">A2 outputs accepted</text>
+			<rect x="405" y="370" width="230" height="30" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<rect x="405" y="370" width="76.66666666666669" height="30" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(21%,42%,72%); fill-rule: evenodd;"/>
+			<text x="405" y="413" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,826) scale(1,-1)">v1</text>
+			<text x="650" y="378" style="font-family: Helvetica-Bold; font-size: 16px;fill: rgb(21%,42%,72%); stroke:none;" transform="translate(0,756) scale(1,-1)">2/6</text>
+			<rect x="740" y="370" width="230" height="30" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<rect x="740" y="370" width="230.0" height="30" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,49%,47%); fill-rule: evenodd;"/>
+			<text x="740" y="413" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,826) scale(1,-1)">v2</text>
+			<text x="985" y="378" style="font-family: Helvetica-Bold; font-size: 16px;fill: rgb(0%,49%,47%); stroke:none;" transform="translate(0,756) scale(1,-1)">6/6</text>
+			<text x="55" y="292" style="font-family: Helvetica-Bold; font-size: 16px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,584) scale(1,-1)">A2 usable branches</text>
+			<rect x="405" y="275" width="230" height="30" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<rect x="405" y="275" width="0" height="30" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(21%,42%,72%); fill-rule: evenodd;"/>
+			<text x="405" y="318" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,636) scale(1,-1)">v1</text>
+			<text x="650" y="283" style="font-family: Helvetica-Bold; font-size: 16px;fill: rgb(21%,42%,72%); stroke:none;" transform="translate(0,566) scale(1,-1)">0/6</text>
+			<rect x="740" y="275" width="230" height="30" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<rect x="740" y="275" width="0" height="30" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,49%,47%); fill-rule: evenodd;"/>
+			<text x="740" y="318" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,636) scale(1,-1)">v2</text>
+			<text x="985" y="283" style="font-family: Helvetica-Bold; font-size: 16px;fill: rgb(0%,49%,47%); stroke:none;" transform="translate(0,566) scale(1,-1)">0/6</text>
+			<text x="55" y="197" style="font-family: Helvetica-Bold; font-size: 16px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,394) scale(1,-1)">Correct A3 predictions</text>
+			<rect x="405" y="180" width="230" height="30" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<rect x="405" y="180" width="38.333333333333314" height="30" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(21%,42%,72%); fill-rule: evenodd;"/>
+			<text x="405" y="223" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,446) scale(1,-1)">v1</text>
+			<text x="650" y="188" style="font-family: Helvetica-Bold; font-size: 16px;fill: rgb(21%,42%,72%); stroke:none;" transform="translate(0,376) scale(1,-1)">1/6</text>
+			<rect x="740" y="180" width="230" height="30" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<rect x="740" y="180" width="38.33333333333337" height="30" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,49%,47%); fill-rule: evenodd;"/>
+			<text x="740" y="223" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,446) scale(1,-1)">v2</text>
+			<text x="985" y="188" style="font-family: Helvetica-Bold; font-size: 16px;fill: rgb(0%,49%,47%); stroke:none;" transform="translate(0,376) scale(1,-1)">1/6</text>
+			<text x="55" y="94" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,188) scale(1,-1)">A2 v2: unique quote offsets computed by code; observed output threshold 2,400, not a backend cap.</text>
+			<path d="M 55,57 L 1065,57 Z" style="stroke: rgb(86%,89%,91%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="55" y="33" style="font-family: Helvetica; font-size: 11px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,66) scale(1,-1)">Source: v1_v2_summary.json. v2 reused A1; new-token totals are not full-workflow cost comparisons.</text>
+		</g>
+	</g>
+</svg>

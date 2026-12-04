@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1120" height="650" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1120 650" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1120" height="650"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-650)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1120" height="650" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="36" y="595" width="5" height="28" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,49%,47%); fill-rule: evenodd;"/>
+			<text x="55" y="603" style="font-family: Helvetica-Bold; font-size: 25px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,1206) scale(1,-1)">Compare methods on the same cases</text>
+			<text x="55" y="575" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,1150) scale(1,-1)">Left: correct / all 150 cases. Right: correct / the same 46 cases answered by A3.</text>
+			<text x="275" y="533" style="font-family: Helvetica-Bold; font-size: 15px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,1066) scale(1,-1)">n = 150</text>
+			<text x="55" y="464" style="font-family: Helvetica; font-size: 14px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,928) scale(1,-1)">Three-role workflow</text>
+			<rect x="275" y="451" width="310" height="30" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<rect x="275" y="451" width="70.26666666666665" height="30" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,49%,47%); fill-rule: evenodd;"/>
+			<text x="275" y="431" style="font-family: Helvetica; font-size: 13px;fill: rgb(0%,49%,47%); stroke:none;" transform="translate(0,862) scale(1,-1)">34/150 = 22.67%</text>
+			<text x="55" y="376" style="font-family: Helvetica; font-size: 14px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,752) scale(1,-1)">Training majority</text>
+			<rect x="275" y="363" width="310" height="30" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<rect x="275" y="363" width="210.8" height="30" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(21%,42%,72%); fill-rule: evenodd;"/>
+			<text x="275" y="343" style="font-family: Helvetica; font-size: 13px;fill: rgb(21%,42%,72%); stroke:none;" transform="translate(0,686) scale(1,-1)">102/150 = 68.00%</text>
+			<text x="55" y="288" style="font-family: Helvetica; font-size: 14px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,576) scale(1,-1)">Item/size majority</text>
+			<rect x="275" y="275" width="310" height="30" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<rect x="275" y="275" width="223.2" height="30" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(21%,42%,72%); fill-rule: evenodd;"/>
+			<text x="275" y="255" style="font-family: Helvetica; font-size: 13px;fill: rgb(21%,42%,72%); stroke:none;" transform="translate(0,510) scale(1,-1)">108/150 = 72.00%</text>
+			<text x="55" y="200" style="font-family: Helvetica; font-size: 14px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,400) scale(1,-1)">Similarity vote</text>
+			<rect x="275" y="187" width="310" height="30" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<rect x="275" y="187" width="219.06666666666666" height="30" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(21%,42%,72%); fill-rule: evenodd;"/>
+			<text x="275" y="167" style="font-family: Helvetica; font-size: 13px;fill: rgb(21%,42%,72%); stroke:none;" transform="translate(0,334) scale(1,-1)">106/150 = 70.67%</text>
+			<text x="700" y="533" style="font-family: Helvetica-Bold; font-size: 15px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,1066) scale(1,-1)">n = 46</text>
+			<rect x="700" y="451" width="310" height="30" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<rect x="700" y="451" width="229.13043478260875" height="30" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,49%,47%); fill-rule: evenodd;"/>
+			<text x="700" y="431" style="font-family: Helvetica; font-size: 13px;fill: rgb(0%,49%,47%); stroke:none;" transform="translate(0,862) scale(1,-1)">34/46 = 73.91%</text>
+			<rect x="700" y="363" width="310" height="30" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<rect x="700" y="363" width="195.43478260869563" height="30" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(21%,42%,72%); fill-rule: evenodd;"/>
+			<text x="700" y="343" style="font-family: Helvetica; font-size: 13px;fill: rgb(21%,42%,72%); stroke:none;" transform="translate(0,686) scale(1,-1)">29/46 = 63.04%</text>
+			<rect x="700" y="275" width="310" height="30" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<rect x="700" y="275" width="242.608695652174" height="30" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(21%,42%,72%); fill-rule: evenodd;"/>
+			<text x="700" y="255" style="font-family: Helvetica; font-size: 13px;fill: rgb(21%,42%,72%); stroke:none;" transform="translate(0,510) scale(1,-1)">36/46 = 78.26%</text>
+			<rect x="700" y="187" width="310" height="30" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<rect x="700" y="187" width="229.13043478260875" height="30" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(21%,42%,72%); fill-rule: evenodd;"/>
+			<text x="700" y="167" style="font-family: Helvetica; font-size: 13px;fill: rgb(21%,42%,72%); stroke:none;" transform="translate(0,334) scale(1,-1)">34/46 = 73.91%</text>
+			<text x="55" y="117" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,234) scale(1,-1)">Item/size majority leads on both comparisons. This chart does not establish statistical significance.</text>
+			<path d="M 55,57 L 1065,57 Z" style="stroke: rgb(86%,89%,91%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="55" y="33" style="font-family: Helvetica; font-size: 11px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,66) scale(1,-1)">Source: method_comparison.csv. Answered-subset results cannot be compared to another method's full-sample result.</text>
+		</g>
+	</g>
+</svg>

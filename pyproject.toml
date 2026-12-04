@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clothing-fit-evidence-workflow"
+version = "0.2.0"
+description = "A traceable fit-evidence study and separately versioned reusable workflow"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+figures = ["reportlab>=4.4,<5"]
+legacy-http = ["tiktoken>=0.8,<1"]
+
+[project.scripts]
+fit-workflow = "portable_fit.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["portable_fit*", "fit_b", "fit_b_v2", "fit_b_final", "fit_b_continuation"]
+

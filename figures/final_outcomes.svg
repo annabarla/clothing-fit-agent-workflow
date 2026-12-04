@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1120" height="580" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1120 580" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1120" height="580"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-580)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1120" height="580" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="36" y="525" width="5" height="28" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,49%,47%); fill-rule: evenodd;"/>
+			<text x="55" y="533" style="font-family: Helvetica-Bold; font-size: 25px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,1066) scale(1,-1)">A useful answer is only one part of the outcome</text>
+			<text x="55" y="505" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,1010) scale(1,-1)">Frozen final experiment | all scheduled cases retained | n = 150</text>
+			<rect x="55" y="350" width="228.93333333333334" height="75" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,49%,47%); fill-rule: evenodd;"/>
+			<text x="157.79066666666665" y="379" style="font-family: Helvetica-Bold; font-size: 21px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,758) scale(1,-1)">34</text>
+			<rect x="283.93333333333334" y="350" width="80.80000000000001" height="75" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(70%,28%,30%); fill-rule: evenodd;"/>
+			<text x="312.6573333333333" y="379" style="font-family: Helvetica-Bold; font-size: 21px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,758) scale(1,-1)">12</text>
+			<rect x="364.73333333333335" y="350" width="693.5333333333333" height="75" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(69%,46%,6%); fill-rule: evenodd;"/>
+			<text x="693.986" y="379" style="font-family: Helvetica-Bold; font-size: 21px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,758) scale(1,-1)">103</text>
+			<rect x="1058.2666666666667" y="350" width="6.7333333333333485" height="75" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,40%,47%); fill-rule: evenodd;"/>
+			<rect x="55" y="278" width="12" height="12" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,49%,47%); fill-rule: evenodd;"/>
+			<text x="79" y="280" style="font-family: Helvetica; font-size: 15px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,560) scale(1,-1)">Correct prediction</text>
+			<text x="473.014" y="280" style="font-family: Helvetica-Bold; font-size: 17px;fill: rgb(0%,49%,47%); stroke:none;" transform="translate(0,560) scale(1,-1)">34/150</text>
+			<rect x="575" y="278" width="12" height="12" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(70%,28%,30%); fill-rule: evenodd;"/>
+			<text x="599" y="280" style="font-family: Helvetica; font-size: 15px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,560) scale(1,-1)">Wrong class prediction</text>
+			<text x="993.014" y="280" style="font-family: Helvetica-Bold; font-size: 17px;fill: rgb(70%,28%,30%); stroke:none;" transform="translate(0,560) scale(1,-1)">12/150</text>
+			<rect x="55" y="210" width="12" height="12" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(69%,46%,6%); fill-rule: evenodd;"/>
+			<text x="79" y="212" style="font-family: Helvetica; font-size: 15px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,424) scale(1,-1)">Abstention</text>
+			<text x="463.562" y="212" style="font-family: Helvetica-Bold; font-size: 17px;fill: rgb(69%,46%,6%); stroke:none;" transform="translate(0,424) scale(1,-1)">103/150</text>
+			<rect x="575" y="210" width="12" height="12" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,40%,47%); fill-rule: evenodd;"/>
+			<text x="599" y="212" style="font-family: Helvetica; font-size: 15px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,424) scale(1,-1)">Technical failure</text>
+			<text x="1002.466" y="212" style="font-family: Helvetica-Bold; font-size: 17px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,424) scale(1,-1)">1/150</text>
+			<text x="55" y="112" style="font-family: Helvetica-Bold; font-size: 16px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,224) scale(1,-1)">Accuracy among answers: 34/46 = 73.91%     |     Coverage: 46/150 = 30.67%</text>
+			<path d="M 55,57 L 1065,57 Z" style="stroke: rgb(86%,89%,91%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="55" y="33" style="font-family: Helvetica; font-size: 11px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,66) scale(1,-1)">Source: results/final_experiment/metrics.json. Abstentions and errors are not wrong class predictions.</text>
+		</g>
+	</g>
+</svg>

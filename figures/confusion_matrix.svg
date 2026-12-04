@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1120" height="580" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1120 580" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1120" height="580"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-580)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1120" height="580" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="36" y="525" width="5" height="28" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,49%,47%); fill-rule: evenodd;"/>
+			<text x="55" y="533" style="font-family: Helvetica-Bold; font-size: 25px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,1066) scale(1,-1)">Where the decisions went</text>
+			<text x="55" y="505" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,1010) scale(1,-1)">Actual self-reported fit by saved A3 outcome | counts, not normalised percentages</text>
+			<text x="265.8225" y="432" style="font-family: Helvetica-Bold; font-size: 15px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,864) scale(1,-1)">small</text>
+			<text x="433.92" y="432" style="font-family: Helvetica-Bold; font-size: 15px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,864) scale(1,-1)">fit</text>
+			<text x="579.075" y="432" style="font-family: Helvetica-Bold; font-size: 15px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,864) scale(1,-1)">large</text>
+			<text x="717.99" y="432" style="font-family: Helvetica-Bold; font-size: 15px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,864) scale(1,-1)">abstained</text>
+			<text x="891.495" y="432" style="font-family: Helvetica-Bold; font-size: 15px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,864) scale(1,-1)">error</text>
+			<text x="129.088" y="358" style="font-family: Helvetica-Bold; font-size: 16px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,716) scale(1,-1)">small</text>
+			<rect x="210" y="330" width="147" height="78" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,94%,93%); fill-rule: evenodd;"/>
+			<text x="276.606" y="359" style="font-family: Helvetica-Bold; font-size: 23px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,718) scale(1,-1)">4</text>
+			<rect x="366" y="330" width="147" height="78" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(84%,92%,92%); fill-rule: evenodd;"/>
+			<text x="432.606" y="359" style="font-family: Helvetica-Bold; font-size: 23px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,718) scale(1,-1)">7</text>
+			<rect x="522" y="330" width="147" height="78" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(93%,96%,96%); fill-rule: evenodd;"/>
+			<text x="588.606" y="359" style="font-family: Helvetica-Bold; font-size: 23px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,718) scale(1,-1)">0</text>
+			<rect x="678" y="330" width="147" height="78" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,84%,72%); fill-rule: evenodd;"/>
+			<text x="738.212" y="359" style="font-family: Helvetica-Bold; font-size: 23px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,718) scale(1,-1)">19</text>
+			<rect x="834" y="330" width="147" height="78" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(95%,95%,96%); fill-rule: evenodd;"/>
+			<text x="900.606" y="359" style="font-family: Helvetica-Bold; font-size: 23px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,718) scale(1,-1)">0</text>
+			<text x="154.896" y="268" style="font-family: Helvetica-Bold; font-size: 16px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,536) scale(1,-1)">fit</text>
+			<rect x="210" y="240" width="147" height="78" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,95%,95%); fill-rule: evenodd;"/>
+			<text x="276.606" y="269" style="font-family: Helvetica-Bold; font-size: 23px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,538) scale(1,-1)">1</text>
+			<rect x="366" y="240" width="147" height="78" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(59%,79%,79%); fill-rule: evenodd;"/>
+			<text x="426.212" y="269" style="font-family: Helvetica-Bold; font-size: 23px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,538) scale(1,-1)">28</text>
+			<rect x="522" y="240" width="147" height="78" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(93%,96%,96%); fill-rule: evenodd;"/>
+			<text x="588.606" y="269" style="font-family: Helvetica-Bold; font-size: 23px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,538) scale(1,-1)">0</text>
+			<rect x="678" y="240" width="147" height="78" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(72%,50%,13%); fill-rule: evenodd;"/>
+			<text x="738.212" y="269" style="font-family: Helvetica-Bold; font-size: 23px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,538) scale(1,-1)">72</text>
+			<rect x="834" y="240" width="147" height="78" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,95%,95%); fill-rule: evenodd;"/>
+			<text x="900.606" y="269" style="font-family: Helvetica-Bold; font-size: 23px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,538) scale(1,-1)">1</text>
+			<text x="131.76" y="178" style="font-family: Helvetica-Bold; font-size: 16px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,356) scale(1,-1)">large</text>
+			<rect x="210" y="150" width="147" height="78" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(93%,96%,96%); fill-rule: evenodd;"/>
+			<text x="276.606" y="179" style="font-family: Helvetica-Bold; font-size: 23px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,358) scale(1,-1)">0</text>
+			<rect x="366" y="150" width="147" height="78" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(88%,94%,93%); fill-rule: evenodd;"/>
+			<text x="432.606" y="179" style="font-family: Helvetica-Bold; font-size: 23px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,358) scale(1,-1)">4</text>
+			<rect x="522" y="150" width="147" height="78" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,95%,95%); fill-rule: evenodd;"/>
+			<text x="588.606" y="179" style="font-family: Helvetica-Bold; font-size: 23px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,358) scale(1,-1)">2</text>
+			<rect x="678" y="150" width="147" height="78" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(93%,88%,80%); fill-rule: evenodd;"/>
+			<text x="738.212" y="179" style="font-family: Helvetica-Bold; font-size: 23px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,358) scale(1,-1)">12</text>
+			<rect x="834" y="150" width="147" height="78" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(95%,95%,96%); fill-rule: evenodd;"/>
+			<text x="900.606" y="179" style="font-family: Helvetica-Bold; font-size: 23px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,358) scale(1,-1)">0</text>
+			<text x="55" y="101" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,202) scale(1,-1)">Read across each actual class. Abstention and error columns remain in the full denominator.</text>
+			<path d="M 55,57 L 1065,57 Z" style="stroke: rgb(86%,89%,91%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="55" y="33" style="font-family: Helvetica; font-size: 11px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,66) scale(1,-1)">Source: metrics.json. Macro F1 uses small/fit/large; abstentions/errors contribute missed true labels.</text>
+		</g>
+	</g>
+</svg>

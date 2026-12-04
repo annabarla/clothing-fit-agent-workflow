@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1120" height="700" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1120 700" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1120" height="700"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-700)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1120" height="700" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="36" y="645" width="5" height="28" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,49%,47%); fill-rule: evenodd;"/>
+			<text x="55" y="653" style="font-family: Helvetica-Bold; font-size: 25px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,1306) scale(1,-1)">Evidence support and predictive agreement are different questions</text>
+			<text x="55" y="625" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,1250) scale(1,-1)">Eight retrospective diagnostic cards | AI-assisted student review | no representative-sample claim</text>
+			<text x="55" y="582" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,1164) scale(1,-1)">Card</text>
+			<text x="215" y="582" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,1164) scale(1,-1)">A3 decision</text>
+			<text x="410" y="582" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,1164) scale(1,-1)">Recorded outcome</text>
+			<text x="655" y="582" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,1164) scale(1,-1)">Machine result</text>
+			<text x="900" y="582" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,1164) scale(1,-1)">Student support</text>
+			<rect x="43" y="520" width="1034" height="42" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<text x="55" y="533" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,1066) scale(1,-1)">card_01</text>
+			<text x="215" y="533" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,1066) scale(1,-1)">abstained</text>
+			<text x="410" y="533" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,1066) scale(1,-1)">fit</text>
+			<text x="655" y="533" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,1066) scale(1,-1)">Abstention / miss</text>
+			<text x="900" y="533" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,1066) scale(1,-1)">supported</text>
+			<text x="55" y="485" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,970) scale(1,-1)">card_02</text>
+			<text x="215" y="485" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,970) scale(1,-1)">fit</text>
+			<text x="410" y="485" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,970) scale(1,-1)">small</text>
+			<text x="655" y="485" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,970) scale(1,-1)">Wrong class</text>
+			<text x="900" y="485" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,970) scale(1,-1)">unsupported</text>
+			<rect x="43" y="424" width="1034" height="42" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<text x="55" y="437" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,874) scale(1,-1)">card_03</text>
+			<text x="215" y="437" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,874) scale(1,-1)">abstained</text>
+			<text x="410" y="437" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,874) scale(1,-1)">small</text>
+			<text x="655" y="437" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,874) scale(1,-1)">Abstention / miss</text>
+			<text x="900" y="437" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,874) scale(1,-1)">supported</text>
+			<text x="55" y="389" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,778) scale(1,-1)">card_04</text>
+			<text x="215" y="389" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,778) scale(1,-1)">fit</text>
+			<text x="410" y="389" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,778) scale(1,-1)">large</text>
+			<text x="655" y="389" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,778) scale(1,-1)">Wrong class</text>
+			<text x="900" y="389" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,778) scale(1,-1)">partially supported</text>
+			<rect x="43" y="328" width="1034" height="42" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<text x="55" y="341" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,682) scale(1,-1)">card_05</text>
+			<text x="215" y="341" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,682) scale(1,-1)">fit</text>
+			<text x="410" y="341" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,682) scale(1,-1)">fit</text>
+			<text x="655" y="341" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,682) scale(1,-1)">Correct</text>
+			<text x="900" y="341" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,682) scale(1,-1)">supported</text>
+			<text x="55" y="293" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,586) scale(1,-1)">card_06</text>
+			<text x="215" y="293" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,586) scale(1,-1)">fit</text>
+			<text x="410" y="293" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,586) scale(1,-1)">small</text>
+			<text x="655" y="293" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,586) scale(1,-1)">Wrong class</text>
+			<text x="900" y="293" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,586) scale(1,-1)">supported</text>
+			<rect x="43" y="232" width="1034" height="42" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<text x="55" y="245" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,490) scale(1,-1)">card_07</text>
+			<text x="215" y="245" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,490) scale(1,-1)">small</text>
+			<text x="410" y="245" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,490) scale(1,-1)">small</text>
+			<text x="655" y="245" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,490) scale(1,-1)">Correct</text>
+			<text x="900" y="245" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,490) scale(1,-1)">supported</text>
+			<text x="55" y="197" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,394) scale(1,-1)">card_08</text>
+			<text x="215" y="197" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,394) scale(1,-1)">small</text>
+			<text x="410" y="197" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,394) scale(1,-1)">fit</text>
+			<text x="655" y="197" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,394) scale(1,-1)">Wrong class</text>
+			<text x="900" y="197" style="font-family: Helvetica; font-size: 13px;fill: rgb(7%,14%,22%); stroke:none;" transform="translate(0,394) scale(1,-1)">partially supported</text>
+			<path d="M 55,57 L 1065,57 Z" style="stroke: rgb(86%,89%,91%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="55" y="33" style="font-family: Helvetica; font-size: 11px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,66) scale(1,-1)">Sources: student_reviews.csv and recorded_outcomes.json. Saved wording retained; no semantic correctness inferred.</text>
+		</g>
+	</g>
+</svg>

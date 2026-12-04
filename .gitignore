@@ -1,0 +1,30 @@
+# Local-only data, outputs and credentials
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+node_modules/
+data/raw/
+data/derived/
+artifacts/
+runs/
+private/
+**/private/
+config/*.local.json
+*.zip
+
+# Local-only demonstration scores, not empirical study evidence
+results/local-*/
+*.egg-info/
+build/
+dist/
+
+# Protected files must not be added outside ignored directories
+**/gold.csv
+**/*_gold.csv
+**/reference_key.hex
+**/identity_map.json
+**/events.jsonl

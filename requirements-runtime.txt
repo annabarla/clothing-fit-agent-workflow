@@ -1,0 +1,3 @@
+# Offline preparation, tests and scoring need only Python 3.10+ standard library.
+# Optional real HTTP inference requires this tokenizer and a configured compatible backend.
+tiktoken>=0.8,<1
