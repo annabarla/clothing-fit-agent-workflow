@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-01",
+  "scope": "Offline clean temporary copy; no Git remote or provider",
+  "python_version": "3.12.2",
+  "commands": [
+    {
+      "command": "python3 -B -m unittest discover -s tests -p test_portable_fit.py -v",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 -B tools/check_delivery.py",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 -B -m portable_fit prepare --config examples/clothing_metric/config.json --input examples/clothing_metric/synthetic_reviews.jsonl --out artifacts/clothing_metric-check",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 -B -m portable_fit run --prepared artifacts/clothing_metric-check --backend fixture --out runs/clothing_metric-check",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 -B -m portable_fit score --prepared artifacts/clothing_metric-check --run runs/clothing_metric-check --out results/local-clothing_metric-check",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 -B -m portable_fit prepare --config examples/footwear/config.json --input examples/footwear/synthetic_reviews.jsonl --out artifacts/footwear-check",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 -B -m portable_fit run --prepared artifacts/footwear-check --backend fixture --out runs/footwear-check",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 -B -m portable_fit score --prepared artifacts/footwear-check --run runs/footwear-check --out results/local-footwear-check",
+      "exit_code": 0
+    }
+  ],
+  "tests_passed": 12,
+  "synthetic_domains": [
+    "clothing_metric",
+    "footwear"
+  ],
+  "runtime_model_calls": 0,
+  "original_metrics_recomputed": false,
+  "real_inference_for_extension": "NOT RUN",
+  "editable_install": "Not executed here; source-checkout commands verified"
+}

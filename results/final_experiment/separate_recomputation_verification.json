@@ -1,0 +1,56 @@
+{
+  "checks": [
+    {
+      "scope": "answered_46",
+      "method": "A3",
+      "denominator": 46,
+      "match": true
+    },
+    {
+      "scope": "full_150",
+      "method": "A3",
+      "denominator": 150,
+      "match": true
+    },
+    {
+      "scope": "answered_46",
+      "method": "training_majority",
+      "denominator": 46,
+      "match": true
+    },
+    {
+      "scope": "full_150",
+      "method": "training_majority",
+      "denominator": 150,
+      "match": true
+    },
+    {
+      "scope": "answered_46",
+      "method": "eligible_item_size_majority",
+      "denominator": 46,
+      "match": true
+    },
+    {
+      "scope": "full_150",
+      "method": "eligible_item_size_majority",
+      "denominator": 150,
+      "match": true
+    },
+    {
+      "scope": "answered_46",
+      "method": "similarity_only_weighted_vote",
+      "denominator": 46,
+      "match": true
+    },
+    {
+      "scope": "full_150",
+      "method": "similarity_only_weighted_vote",
+      "denominator": 150,
+      "match": true
+    }
+  ],
+  "all_eight_method_scope_comparisons_agree": true,
+  "implementation": "Unchanged fit_b/recompute.py, separate Python processes",
+  "scope": "A3 and three baselines on full 150 and same fixed 46 cases",
+  "limitation": "Separate deterministic implementation, not independent human/semantic verification"
+}

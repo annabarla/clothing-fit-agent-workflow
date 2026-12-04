@@ -1,0 +1,104 @@
+card_id,case_ref,student_initial_reasoning,student_initial_uncertainty,student_initial_assessment,student_support_label,student_evidence_support_judgement,student_uncertainty_assessment,student_learning
+card_01,case_caafa0e10f4dcebade8a0ee7,"The most useful evidence is the similarity between the target person and the historical reviewer, because their similar body profiles make the historical experience relevant to the target.",The main limitation is that we have only one historical review from a similar person. This makes it difficult to know whether that person’s experience also applies to the target.,"Before seeing A3’s response, I consider the evidence insufficient because it relies on only one historical review from a person with a similar body profile. In addition, the wording of the review is ambiguous about whether the garment was too tight or too loose.",supported,"REASONING:
+I consider A3's abstention reasonable because only one historical review is available for comparison. A3 correctly acknowledges the limited evidence and the absence of an explicit statement about tightness or looseness.
+
+FINAL ASSESSMENT OF THE DECISION:
+Despite that possible interpretation, I agree with the decision to abstain because a single review provides too little evidence for a confident conclusion about the target.
+
+REVIEW METHOD:
+The student compared the saved Parts A and B, with AI-assisted explanations and English wording. The judgement concerns the support for A3's reasoning and abstention. The card's gold outcome has not yet been viewed.","Although the wording is ambiguous, ordering a larger size and still reporting poor fit around the hips suggests to me that the garment may have been too tight. This is an implicit indication rather than an explicit statement, so uncertainty remains.","POST-REVEAL OBSERVATION:
+The historical reviewer reported “small”, while the target reported “fit”, despite their similar body profiles. A3 abstained, so this case was counted as a miss rather than a wrong class prediction. The comparison shows that the experience of one similar reviewer did not reliably indicate the target’s outcome in this case.
+
+STUDENT REFLECTION:
+I still consider the abstention reasonable because only one historical review was available. Knowing the target outcome afterwards does not change how limited the evidence was when A3 made its decision."
+card_02,case_4efa19fb0e523dd8b461dd9e,"The most useful evidence is A1’s comparison with three historical reviewers who selected the same size. Two reported “fit” and one reported “small”, providing relevant information about previous experiences with the garment.","The main limitation is that the historical reviewers are only partially comparable to the target. Their height differences range from 2.54 to 7.62 cm, and body type matches for only one reviewer, differs for another and is missing for the third. These differences reduce my confidence in transferring their experiences to the target.","Before seeing A3’s response, I consider the evidence uncertain. A1 favours “fit”, while A2 includes signals that the garment runs small and other mixed or unclear descriptions. The imperfect comparability of the reviewers and the differing signals make a confident conclusion difficult.",unsupported,"REASONING:
+I do not consider A3’s prediction sufficiently supported because the historical reviewers are not sufficiently comparable to the target. One reviewer shares the target’s body type, another has a different body type, and body type information is missing for the third.
+
+FINAL ASSESSMENT OF THE DECISION:
+I remain uncertain and do not agree with the decision to predict “fit”. In my view, the limited comparability of the reviewers makes the evidence insufficient to justify that conclusion.
+
+REVIEW METHOD:
+I compared the saved Parts A and B with AI-assisted explanations and English wording. My judgement concerns the support for A3’s reasoning and decision to predict “fit”. The card’s gold outcome has not yet been viewed.","NUANCE IN MY INTERPRETATION:
+Although the closest reviewer shares the target’s body type, I do not consider this single match sufficient to overcome the differences and missing information in the other comparisons.","POST-REVEAL OBSERVATION:
+A3 predicted “fit”, while the target reported “small”. The case was recorded as a wrong class prediction.
+
+STUDENT REFLECTION:
+Before seeing the outcome, I considered the evidence insufficient to support “fit” because the reviewers were only partially comparable to the target and one lacked body type information. My concern about the limited evidence remains. Although the actual outcome was “small”, this does not establish that “small” was better supported by the information available before the reveal."
+card_03,case_44f1fdb2d9d8b446fa19b84d,"The most important finding is the absence of usable historical comparisons. A1 returned no eligible neighbours, and A2 had no historical reviews from which to extract fit signals. In my view, making a prediction without this evidence would risk an unsupported conclusion.","The main limitation is the absence of usable historical cases and reviews in the saved evidence bundle. Without them, I cannot assess body-type similarities or compare relevant fit experiences with the target’s profile.","Before seeing A3’s response, I do not consider the available evidence sufficient to formulate a fit prediction for the target. Neither A1 nor A2 provides usable historical evidence to support a choice among “fit”, “small” and “large”.",supported,"REASONING:
+I consider A3’s abstention reasonable because no usable historical comparisons are available to support a fit prediction for the target.
+
+FINAL ASSESSMENT OF THE DECISION:
+I agree with A3’s decision to abstain. It is consistent with my initial assessment that the available evidence was insufficient to formulate a fit prediction for the target.
+
+REVIEW METHOD:
+I compared the saved Parts A and B with AI-assisted explanations and English wording. My judgement concerns the support for A3’s reasoning and abstention. The card’s gold outcome has not yet been viewed.","NUANCE IN MY INTERPRETATION:
+I do not identify any additional ambiguity that would change my assessment of A3’s abstention.","POST-REVEAL OBSERVATION:
+The target reported “small”. A3 abstained without predicting a fit class, so this case was counted as a miss in the full-sample evaluation.
+
+STUDENT REFLECTION:
+Knowing the target’s outcome does not change my assessment. I still consider A3’s abstention reasonable because no usable historical comparisons or reviews were available to support a fit prediction."
+card_04,case_c5d2ad17a5ca329384bef002,The most useful evidence is A1’s comparison with six historical reviewers who selected the same size for the same garment. Five reported “fit” and one reported “small”. This provides relevant historical evidence about experiences with the target’s selected size.,"The main limitation is that the historical reviewers are only partially comparable to the target: some have different body types, body type information is missing for two, and all are taller. A2 also contains redacted or ambiguous size references and fit descriptions with limited applicability, so it does not provide sufficiently clear textual support for the target’s selected size.","Before seeing A3’s response, I would predict “fit” because I consider A1’s historical evidence sufficient: five of the six reviewers reported “fit” for the same garment and selected size. I recognise the limitations in reviewer comparability and the lack of clear applicable support from A2, but my initial assessment favours “fit”.",partially supported,"REASONING:
+A1’s majority in favour of “fit” initially made the decision convincing to me. However, all historical reviewers are taller than the target, which limits how directly their fit experiences can be applied to the target.
+
+FINAL ASSESSMENT OF THE DECISION:
+I maintain my initial assessment in favour of “fit”. However, I consider A3’s decision only partially supported because the reviewers’ height differences limit the applicability of the historical comparisons.
+
+REVIEW METHOD:
+I compared the saved Parts A and B with AI-assisted explanations and English wording. My judgement concerns the support for A3’s reasoning and decision to predict “fit”. The card’s gold outcome has not yet been viewed.","NUANCE IN MY INTERPRETATION:
+Since these reviewers are taller than the target, their comments about the garment being too short may partly reflect their greater height. I therefore give these comments limited weight when assessing the shorter target.","POST-REVEAL OBSERVATION:
+A3 predicted “fit”, while the target reported “large”. The case was recorded as a wrong class prediction. My initial assessment had also favoured “fit”.
+
+STUDENT REFLECTION:
+I consider the height differences a possible factor in why the historical comparisons did not predict the target’s outcome. However, the label “large” does not specify which aspect of the fit was unsuitable, so I cannot establish that height caused the prediction error."
+card_05,case_b45f7e47e1eb0494496b3a23,"The most useful evidence is A1’s comparison with eight historical reviewers of the same garment and selected size: six reported “fit” and two reported “large”. A2 identifies explicit fit statements from two hourglass reviewers with weights similar to the target’s. These statements provide useful context for reviews already included in A1, rather than additional independent observations.","The main limitation is that the reviewers are only partially comparable to the target. The two hourglass reviewers with weights similar to the target’s are shorter, while the reviewer with the same height and weight has a different body type.","Before seeing A3’s response, I would predict “fit” because it is the most frequently reported outcome among A1’s historical reviewers: six of eight reported “fit”. I consider this majority sufficient for my initial assessment, while recognising the limitations in reviewer comparability.",supported,"REASONING:
+I consider A3’s decision supported because “fit” is the predominant outcome in A1, and A2 identifies applicable fit statements from reviewers who share the target’s hourglass body type and have similar weights. I still recognise the limitations in reviewer comparability and the available information.
+
+FINAL ASSESSMENT OF THE DECISION:
+I agree with A3’s decision to predict “fit” and maintain my initial assessment in favour of this class, while recognising the stated evidence limitations.
+
+REVIEW METHOD:
+I compared the saved Parts A and B with AI-assisted explanations and English wording. My judgement concerns the support for A3’s reasoning and decision to predict “fit”. The card’s gold outcome has not yet been viewed.","NUANCE IN MY INTERPRETATION:
+I consider A2’s explicit “large” comment relevant, but give it limited weight because the reviewer is taller than the target and their weight and body type are unavailable. This missing information limits how directly the review can be applied to the target.","POST-REVEAL OBSERVATION:
+A3 predicted “fit”, and the target reported “fit”. The case was recorded as a correct class prediction. My initial assessment had also favoured “fit”.
+
+STUDENT REFLECTION:
+I still agree with A3’s decision, which I considered supported before seeing the outcome. The prediction was correct in this case, while the limitations in reviewer comparability and textual interpretation remain."
+card_06,case_174c1666b36b8ab1721fe068,"The most useful evidence is A1’s comparison with three historical reviewers of the same garment and selected size: two reported “fit” and one reported “small”. The closest reviewer has height and weight similar to the target’s and explicitly describes a great fit, although body type is missing. This review is shared with A2 and should not be counted as an additional independent observation.",The main limitation is the small number of historical comparisons: only three reviewers are available. I therefore consider the evidence limited and remain uncertain about how well their fit experiences apply to the target.,"Before seeing A3’s response, I consider the evidence insufficient to choose a fit class for the target. A1 favours “fit”, but the comparison relies on only three reviewers and the closest reviewer’s body type is unavailable. A2 does not meet its applicability threshold. I would therefore refrain from making a prediction at this stage.",supported,"REASONING:
+I consider A3’s decision supported because its rationale explains how the two “fit” reports and the closest reviewer’s positive experience support the prediction. It also acknowledges the small number of comparisons and the missing body type.
+
+FINAL ASSESSMENT OF THE DECISION:
+I initially preferred not to predict a class, but after reading A3’s rationale I consider its decision to predict “fit” reasonable. I recognise that the available evidence remains limited.
+
+REVIEW METHOD:
+I compared the saved Parts A and B with AI-assisted explanations and English wording. My judgement concerns the support for A3’s reasoning and decision to predict “fit”. The card’s gold outcome has not yet been viewed.","NUANCE IN MY INTERPRETATION:
+I consider “fit” a reasonable prediction, but it is important to state that A2 does not meet its minimum evidence requirement. The decision therefore relies on A1, rather than on two usable branches.","POST-REVEAL OBSERVATION:
+A3 predicted “fit”, while the target reported “small”. The case was recorded as a wrong class prediction. Before seeing A3, I had preferred not to predict a class; after reading its rationale, I considered “fit” reasonable.
+
+STUDENT REFLECTION:
+After seeing the outcome, I think A3’s rationale persuaded me more than the available evidence justified. Although the explanation led me to accept “fit”, my initial concerns about the limited evidence remained relevant."
+card_07,case_b760fa395af52dd69e0844b3,"The most useful evidence is A1’s comparison with eight historical reviewers of the same garment and selected size: five reported “small” and three reported “fit”. Three reviewers share the target’s hourglass body type and four match the target’s height, providing relevant points of comparison.","The main limitation is that A2 does not provide enough explicit, applicable signals for the selected size to meet its evidence threshold. The assessment therefore relies on A1 rather than on two usable branches.","Before seeing A3’s response, I lean towards “small” because five of A1’s eight historical reviewers reported “small”. However, A2 does not provide enough applicable evidence to meet its threshold, so this assessment relies on A1 rather than on two usable branches.",supported,"REASONING:
+I consider A3’s decision supported by A1’s majority of five “small” reports among eight reviewers of the same garment and selected size. This is the evidence on which I had also based my initial assessment.
+
+FINAL ASSESSMENT OF THE DECISION:
+I agree with A3’s decision to predict “small” and maintain my initial assessment, while recognising A2’s insufficiency and the differing historical outcomes.
+
+REVIEW METHOD:
+I compared the saved Parts A and B with AI-assisted explanations and English wording. My judgement concerns the support for A3’s reasoning and decision to predict “small”. The card’s gold outcome has not yet been viewed.","NUANCE IN MY INTERPRETATION:
+I retain some reservations because A2 does not provide a usable second branch, and three of A1’s eight reviewers reported “fit”. Although “small” is the majority outcome, the historical experiences are not uniform.","POST-REVEAL OBSERVATION:
+A3 predicted “small”, and the target reported “small”. The case was recorded as a correct class prediction. My initial assessment had also favoured “small”.
+
+STUDENT REFLECTION:
+I maintain my assessment that A3’s decision was supported and agree with the prediction “small”. My reservations about A2’s insufficiency and the three historical “fit” reports remain, even though the prediction was correct in this case."
+card_08,case_5215666c7ce8c8ff7dc16d66,"The most useful evidence is the closest historical reviewer, who shares the target’s athletic body type and reported “small” for the same garment and selected size. Their review explicitly states that the garment runs small. This provides useful context for a reviewer already included in A1, rather than an additional independent observation.","The main limitation is that there are only three historical comparisons and the reviewers are only partially comparable to the target. Even the closest reviewer differs in height and weight, while the two “fit” reviewers differ more and one lacks body type information. A2 does not meet its minimum evidence requirement, so it cannot provide a usable second branch. Its applicable “small” signal concerns a reviewer already included in A1.","Before seeing A3’s response, I would abstain from predicting a fit class. Sharing the “athletic” body-type label does not mean that the closest reviewer has the same body proportions as the target. Given the limited comparisons and remaining profile differences, I do not consider the evidence sufficient to choose a class.",partially supported,"REASONING:
+I consider A3’s decision partially supported because the available information is incomplete. Detailed body measurements are not provided, so sharing the “athletic” label does not establish similar body proportions. One of the reviewers reporting “fit” has no recorded body type, and A2 does not meet its minimum evidence requirement.
+
+FINAL ASSESSMENT OF THE DECISION:
+I maintain my initial preference to abstain. Although the closest reviewer provides some relevant evidence for “small”, I do not consider the available evidence sufficient to justify choosing a class.
+
+REVIEW METHOD:
+I compared the saved Parts A and B with AI-assisted explanations and English wording. My judgement concerns the support for A3’s reasoning and decision to predict “small”. The card’s gold outcome has not yet been viewed.","NUANCE IN MY INTERPRETATION:
+In my view, prioritising the single closest reviewer is too risky when the overall weighted support slightly favours “fit”. With only three comparisons and incomplete body-profile information, I do not consider that single report sufficient to resolve the uncertainty.","POST-REVEAL OBSERVATION:
+A3 predicted “small”, while the target reported “fit”. The case was recorded as a wrong class prediction. My initial assessment favoured abstention, and I maintained that preference after reading A3’s rationale.
+
+STUDENT REFLECTION:
+Before seeing the outcome, I was not convinced by “small” because only one of the three historical reviewers reported it. After seeing that the target reported “fit”, I find the two historical “fit” reports more persuasive. This reconsideration occurred after the reveal; my assessment before the reveal was abstention."

@@ -1,0 +1,11 @@
+{
+  "scope": "Submission-copy packaging checks only; no runtime model calls, test execution or scoring",
+  "python_ast_and_json_parse": "passed",
+  "manifest_hashes": "passed",
+  "entrypoint_markdown_links": "passed",
+  "excluded_filename_and_personal_path_checks": "passed",
+  "credential_pattern_check": "passed; limited pattern check, not certification",
+  "git_or_remote_created": false,
+  "publication_performed": false,
+  "unfinished_work": "docs/remaining_work.md"
+}

@@ -1,0 +1,19 @@
+{
+  "record_version": "student-diagnostic-six-rerun-v2-2026-11-25",
+  "authority": "student",
+  "professor_approved_exception_established": false,
+  "authorization_quote": "I authorize one diagnostic rerun of the SAME six validation cases after these software checks pass, using the existing de-identification and hidden-label protections.",
+  "maximum_reruns": 1,
+  "same_six_cases_only": true,
+  "source_run": "runs/codex-diagnostic-six-v1",
+  "deidentified_inputs_only": true,
+  "existing_chatgpt_sign_in_only": true,
+  "gold_for_selection_or_runtime": false,
+  "gold_for_separate_scoring_after_all_outputs_frozen": true,
+  "no_correctness_feedback_to_agents": true,
+  "case_replacement_or_correctness_retry": false,
+  "reuse_exact_unchanged_A1_outputs": true,
+  "api_key_billing_fallback": false,
+  "final_test_authorized": false,
+  "academic_status": "Student consent only; no professor-approved exception or manual-labelling waiver established."
+}

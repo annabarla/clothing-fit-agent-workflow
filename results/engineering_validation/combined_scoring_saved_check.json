@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "tests_run": 11,
+  "failures": 0,
+  "errors": 0,
+  "runtime_model_calls": 0,
+  "actual_final_gold_read": false,
+  "receipt_source": "results/final-150-combined-scoring-software-v1/software_checks.json",
+  "receipt_source_sha256": "31138f1645eb8965ccb3d91c86c8ab5b39245d2a03373d7a60f68b969e6e65e3",
+  "scope": "Projection of an existing software-check receipt; tests not rerun during packaging"
+}

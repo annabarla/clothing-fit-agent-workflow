@@ -1,0 +1,20 @@
+{
+  "generator": "tools/make_figures.py",
+  "generator_sha256": "f8ec6af587787fb255c4230a9a284d9fe41c85cc916b7693c584c25688236969",
+  "source_sha256": {
+    "results/engineering_validation/v1_v2_summary.json": "b5cbb4273592ebd76eb78ecf0a227a593be61fcdc511dbc47d1fe9bf56e166e7",
+    "results/final_experiment/method_comparison.csv": "83f280cd6add94266186ff2b7ce9b1553dc454cebdb366bac4dc341053b04215",
+    "results/final_experiment/metrics.json": "006fc034c24a47ecf2593b4da92074b0b38a29cb43d8f5995a1c951d06d9f10d",
+    "results/manual_review/recorded_outcomes.json": "4da393d000df2137e10ae1a4977167ef4f181f1a4afb9bbc0e907ea6dec895b3",
+    "results/manual_review/student_reviews.csv": "d6b0dc21cef627a66f2fc7296cbe7b729544545c09293e2c66310f730dfad17b"
+  },
+  "figures": {
+    "final_outcomes.svg": "06a459df00e535d495a2ce18890f300cd04faf27c7944a0d5730504d0e8ba329",
+    "confusion_matrix.svg": "d83d619d93878b71359e2a4b5fd100da2033985f1d962115828a414c76e045c3",
+    "baseline_comparison.svg": "89d26fb9e4f466828aabd297846a5fa6772a28ad40aaa31264661082cd855620",
+    "engineering_revision.svg": "9536ff6b245b59ad3ac2d0b7b480621fafa01c533aa6ad629974d6964799e9fa",
+    "manual_review_summary.svg": "0914e443d33470e9a1022a37986ba3b22ab6398d4daf40c83fa7a4ce5731c72e"
+  },
+  "original_metrics_recomputed": false,
+  "model_calls": 0
+}

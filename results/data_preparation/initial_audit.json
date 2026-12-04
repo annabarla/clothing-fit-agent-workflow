@@ -1,0 +1,16 @@
+{
+  "rows": 192544,
+  "columns": 15,
+  "unique_users": 105571,
+  "unique_items": 5850,
+  "raw_bytes": 123251881,
+  "sha256_before": "015dd071b6752f44c515ce235242753cce1043d40c2c6e965b24ae768734e7d6",
+  "sha256_after": "015dd071b6752f44c515ce235242753cce1043d40c2c6e965b24ae768734e7d6",
+  "exact_duplicate_rows_beyond_first": 189,
+  "fit_counts": {
+    "fit": 142058,
+    "small": 25779,
+    "large": 24707
+  },
+  "rows_removed": 0
+}

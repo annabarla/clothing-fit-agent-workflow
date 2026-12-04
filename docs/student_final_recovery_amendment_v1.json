@@ -1,0 +1,16 @@
+{
+  "record_version": "student-final-recovery-only-continuation-1",
+  "authority": "student",
+  "authorized_inference_scope": "Only original selected cases 54-150 (97), under existing 150-case authorization",
+  "original_run": "runs/final-150-v2-frozen-v1",
+  "authorization_quote": "I authorize a documented recovery-only amendment to continue the existing 150-case experiment.",
+  "otherwise_instructions": "Preserve original block/artifacts. Count case 53 as a technical failure without retry/replacement; retain its valid A1/A2. Carry known usage plus unknown interrupted consumption.",
+  "actual_consumption_of_interrupted_A3": null,
+  "unknown_is_zero": false,
+  "inference_policies_or_budgets_changed": false,
+  "gold_read_or_scoring_authorized": false,
+  "another_unknown_recovery_condition": "Stop, preserve and report; no automatic call repetition",
+  "professor_approved_exception_established": false,
+  "no_api_key_fallback": true,
+  "preserve_all_150_cases": true
+}

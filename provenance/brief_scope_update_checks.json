@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-01",
+  "change": "Conditional text-annotation exercise removed from outstanding mandatory tasks; scope interpretation documented",
+  "protected_existing_files_unchanged": 11003,
+  "historical_records_unchanged": true,
+  "no_professor_approval_or_exemption_invented": true,
+  "no_annotation_completion_claimed": true,
+  "existing_student_judgements_and_experimental_outputs_unchanged": true,
+  "model_calls": 0,
+  "metrics_recomputed": false,
+  "links_and_static_checks": "Passed tools/check_delivery.py"
+}

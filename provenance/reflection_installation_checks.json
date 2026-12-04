@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-03",
+  "approval_scope": "Student-approved reflection preview v5 only",
+  "exact_copy_of_approved_markdown_and_pdf": true,
+  "pdf_pages": 1,
+  "renderer_one_page_and_text_agreement": true,
+  "renderer_rejects_changed_approved_text": true,
+  "preservation_snapshot_files_checked": 11033,
+  "all_snapshot_files_unchanged": true,
+  "previous_scaffold_preserved_outside_delivery": true,
+  "updated_current_documents": [
+    "README.md",
+    "reports/README.md",
+    "reports/analysis.md",
+    "docs/remaining_work.md",
+    "docs/ai_assistance.md",
+    "docs/privacy_and_publication.md"
+  ],
+  "runtime_calls": 0,
+  "new_scoring": false,
+  "github_publication": false
+}

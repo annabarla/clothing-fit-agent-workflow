@@ -1,0 +1,15 @@
+{
+  "record_version": "student-authorization-2026-11-25-one-validation",
+  "recorded_by": "Coding assistant, quoting the student's explicit instruction in this chat",
+  "authority": "student",
+  "professor_approved_exception_established": false,
+  "authorization_quote": "I authorize using my Codex/ChatGPT sign-in for ONE validation case, using de-identified inputs only. Record this as student authorization, not as evidence of a professor-approved exception.",
+  "authorized_backend": "Codex using existing ChatGPT sign-in; no API-key billing fallback",
+  "maximum_real_validation_cases": 1,
+  "final_test_authorized": false,
+  "deidentified_inputs_only": true,
+  "forbidden_target_fields": ["target review", "target heading", "target rating", "target fit label"],
+  "budget_instruction_quote": "Distinguish limits you can enforce from limits the backend does not support. Do not claim unsupported guarantees or weaken hidden-label isolation to make the run succeed.",
+  "course_instructions_status": "Original course brief is not present. The handoff mentions a conditional 200 personally labelled items requirement; this authorization does not waive it or establish a professor-approved exception.",
+  "difference_from_previous_handoff": "Student authorizes bounded hosted release of de-identified inputs for one validation case; original hosted_text_release_authorized default was false. Native per-request hard token/call caps are not promised; application controls and observed usage checks are documented separately. No final-test authorization."
+}

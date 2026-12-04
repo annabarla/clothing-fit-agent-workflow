@@ -1,0 +1,24 @@
+{
+  "denominator": 9771,
+  "unit": "retained validation rental record",
+  "counts": {
+    "validation_cases": 9771,
+    "no_retrievable_evidence_either_branch": 2842,
+    "a1_neighbour_requirement_met": 3989,
+    "a2_nonempty_text_retrieval_requirement_met": 5739,
+    "both_retrieval_requirements_met": 3989,
+    "no_eligible_same_item_same_size_history": 2842,
+    "neither_retrieval_requirement_met": 4032
+  },
+  "percentages": {
+    "validation_cases": 100.0,
+    "no_retrievable_evidence_either_branch": 29.08607102650701,
+    "a1_neighbour_requirement_met": 40.8248899805547,
+    "a2_nonempty_text_retrieval_requirement_met": 58.73503223825606,
+    "both_retrieval_requirements_met": 40.8248899805547,
+    "no_eligible_same_item_same_size_history": 29.08607102650701,
+    "neither_retrieval_requirement_met": 41.26496776174394
+  },
+  "A2_interpretation_performed": false,
+  "model_calls": 0
+}

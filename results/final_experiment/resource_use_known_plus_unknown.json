@@ -1,0 +1,19 @@
+{
+  "known_cumulative_tokens": 2046675,
+  "actual_total_tokens_exact": null,
+  "unknown_consumption": [
+    {
+      "actual_total_tokens": null,
+      "attempt_id": "case_ef37c2cb5d5c8e1d4a47d758__A3__1",
+      "origin": "ORIGINAL_CARRIED_NO_RETRY",
+      "reason": "Native model/service error; see restricted event log"
+    }
+  ],
+  "total_usage_statement": "2046675 known tokens + unquantified consumption of 1 interrupted call(s)",
+  "observed_usage_updates": 749,
+  "reserved_role_attempts": 450,
+  "monitored_known_token_budget": 3000000,
+  "unknown_not_assumed_zero": true,
+  "scoring_model_calls": 0,
+  "resource_scope": "Original final run plus authorized continuation; historical pilots excluded"
+}

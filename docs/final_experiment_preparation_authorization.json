@@ -1,0 +1,12 @@
+{
+  "version": "final-preparation-1",
+  "authority": "student",
+  "preparation_authorized": true,
+  "inference_authorized_by_this_chat_turn": false,
+  "scoring_authorized_by_this_chat_turn": false,
+  "instruction": "Prepare the final 150-case experiment. Do not run model inference yet.",
+  "future_execution_gate": "Operator must explicitly invoke run --authorize-inference; this records separate student execution consent for the frozen experiment.",
+  "future_data_release": "Only existing de-identified projections and historical excerpts; ChatGPT sign-in, no API-key fallback.",
+  "professor_approved_exception_established": false,
+  "preserve_all_pilots": true
+}

@@ -1,0 +1,18 @@
+{
+  "authority": "student",
+  "record_version": "combined-final-scoring-1",
+  "authorization_quote": "I authorize separate Python scoring of the COMBINED frozen 150-case experiment, including the documented continuation and technical failure for case 53.",
+  "combined_run": "runs/final-150-v2-continuation-v1",
+  "original_manifest": "runs/final-150-v2-frozen-v1/scheduled.csv",
+  "expected_cases": 150,
+  "expected_answered": 46,
+  "expected_abstained": 103,
+  "expected_technical_failures": 1,
+  "case_53_must_remain_error": true,
+  "gold_only_after_freeze_and_baseline_verification": true,
+  "answered_subset_rule": "Exactly saved A3 status == answered, fixed before gold; 46 cases",
+  "runtime_agent_calls_authorized": false,
+  "output_prompt_threshold_or_retry_changes_authorized": false,
+  "professor_approved_exception_established": false,
+  "resource_total": "Known cumulative tokens plus unresolved original A3/53 consumption, never an exact total"
+}

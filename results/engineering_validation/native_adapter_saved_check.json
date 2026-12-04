@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "tests": 44,
+  "failures": 0,
+  "errors": 0,
+  "external_model_calls": 0,
+  "receipt_source": "results/codex-native-software-v4/checks.json",
+  "receipt_source_sha256": "cf61978a0fc97501c7acb676e67d9007b216a323c46bcbc247d89c4c367bfdf9",
+  "scope": "Projection of an existing software-check receipt; tests not rerun during packaging"
+}

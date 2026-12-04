@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-01",
+  "scope": "Documentary changes only",
+  "updated": [
+    "README submission table and navigation",
+    "Original/derived data dictionary",
+    "Historical plan/error sources plus current indexes",
+    "Decision history",
+    "Explicit reproduction levels"
+  ],
+  "original_files_verified_unchanged": 10857,
+  "historical_copies_byte_identical": true,
+  "original_fields_documented": 15,
+  "new_document_links_valid": true,
+  "saved_final_metrics_and_student_values_unchanged": true,
+  "new_runtime_model_calls": 0,
+  "metrics_recomputed": false,
+  "unperformed_activities_and_unestablished_approvals": "Explicitly identified, not filled in",
+  "software_tests_rerun": false,
+  "reason": "No executable workflow change; document/static integrity checks only"
+}

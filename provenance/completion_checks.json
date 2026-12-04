@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-01",
+  "delivery_version": "0.2.0",
+  "original_files_checked_unchanged": 10818,
+  "historical_public_package_files_unchanged": 24,
+  "copied_final_evidence_byte_identical": true,
+  "approved_student_field_values_unchanged": true,
+  "new_runtime_model_calls": 0,
+  "original_metrics_recomputed": false,
+  "offline_tests_passed": 12,
+  "relocated_demo_domains": [
+    "clothing_metric",
+    "footwear"
+  ],
+  "readme_figures_generated": 5,
+  "architecture_diagram_preserved": true,
+  "figure_previews_visually_checked": true,
+  "reflection_pdf_pages": 1,
+  "reflection_preview_visually_checked": true,
+  "reflection_status": "AI-assisted draft; student review pending",
+  "syllabus_criterion": "What went wrong, why it went wrong, and implications for relying on the agent next time",
+  "new_domain_live_inference": "NOT RUN",
+  "github_publication": false,
+  "zip_created": false,
+  "limits": [
+    "Static privacy checks are not complete security or legal certification",
+    "Fresh native model/CLI compatibility and new-domain semantics not live validated",
+    "Protected original data/archive intentionally excluded",
+    "Student review, course exceptions and licensing/publication decisions remain"
+  ]
+}

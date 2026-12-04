@@ -1,0 +1,61 @@
+{
+  "source_sha256": "015dd071b6752f44c515ce235242753cce1043d40c2c6e965b24ae768734e7d6",
+  "config_sha256": "cbe871106dba9115d50b4b24317f217827de312a89141185e76c40de5ccc0ea4",
+  "counts": {
+    "lines": 192544,
+    "parsed_objects": 192544,
+    "deduplicated_objects": 192355,
+    "outside_exact_category": 99603,
+    "category_retained": 92752,
+    "exact_duplicates_removed": 189,
+    "eligible_before_split": 92752
+  },
+  "measurement_counts": {
+    "height_valid": 92440,
+    "weight_valid": 78228,
+    "weight_missing": 14522,
+    "height_missing": 312,
+    "weight_unusual": 2
+  },
+  "split": {
+    "boundaries_inclusive": [
+      "2017-04-15",
+      "2017-08-29"
+    ],
+    "windows": [
+      {
+        "window": "train",
+        "window_rows": 64899,
+        "retained_rows": 64899,
+        "excluded_rows_prior_users": 0,
+        "excluded_users": 0,
+        "date_min": "2011-02-14",
+        "date_max": "2017-04-15"
+      },
+      {
+        "window": "validation",
+        "window_rows": 13979,
+        "retained_rows": 9771,
+        "excluded_rows_prior_users": 4208,
+        "excluded_users": 2360,
+        "date_min": "2017-04-16",
+        "date_max": "2017-08-29"
+      },
+      {
+        "window": "test",
+        "window_rows": 13874,
+        "retained_rows": 9518,
+        "excluded_rows_prior_users": 4356,
+        "excluded_users": 2590,
+        "date_min": "2017-08-30",
+        "date_max": "2018-01-05"
+      }
+    ]
+  },
+  "training_scales": {
+    "height_cm": 10.159999999999997,
+    "weight_kg": 10.886216880000006
+  },
+  "duplicate_rule": "SHA256 of canonical JSON complete object; first input occurrence retained",
+  "date_limitation": "Posting date is an availability proxy, not rental time"
+}

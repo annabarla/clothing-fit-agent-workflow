@@ -1,0 +1,19 @@
+{
+  "record_version": "student-diagnostic-six-2026-11-25",
+  "recorded_by": "Coding assistant, from the student's explicit instruction in this chat",
+  "authority": "student",
+  "professor_approved_exception_established": false,
+  "authorization_quote": "I authorize the proposed diagnostic pilot of SIX additional validation cases using de-identified inputs and my existing ChatGPT/Codex sign-in. Record this as student authorization.",
+  "maximum_additional_validation_cases": 6,
+  "stratum_quotas": {"both": 4, "A2_retrieval_only": 2},
+  "random_without_replacement_within_strata": true,
+  "gold_for_selection_or_runtime": false,
+  "gold_for_separate_scoring_after_all_outputs_frozen": true,
+  "no_correctness_feedback_to_agents": true,
+  "preserve_previous_case": true,
+  "deidentified_inputs_only": true,
+  "api_key_billing_fallback": false,
+  "case_replacement_or_correctness_retry": false,
+  "final_test_authorized": false,
+  "academic_status": "Student consent only. No professor-approved exception or waiver of course-specific manual-labelling requirements is established."
+}

@@ -1,0 +1,13 @@
+{
+  "state": "SOFTWARE-TESTED",
+  "synthetic_fixtures_only": true,
+  "run": 25,
+  "failures": 0,
+  "errors": 0,
+  "success": true,
+  "model_calls": 0,
+  "timestamp": "2026-11-25T17:36:22.417967+00:00",
+  "receipt_source": "results/software_checks/test_summary.json",
+  "receipt_source_sha256": "74911a6445ba7c339bccea9539cc7ae716bf6e7c54a6371300fe542dbdaf0740",
+  "scope": "Projection of an existing software-check receipt; tests not rerun during packaging"
+}

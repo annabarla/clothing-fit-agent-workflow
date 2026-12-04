@@ -1,0 +1,1459 @@
+{
+  "status": "Source-linked delivery with offline-tested extension; reflection approved by student; publication pending",
+  "original_files_verified_unchanged": 10857,
+  "inference_or_scoring_executed": false,
+  "original_metrics_recomputed": false,
+  "github_published": false,
+  "git_initialised": false,
+  "zip_created": false,
+  "syntax_checks": "See packaging_checks.json and completion_checks.json",
+  "excluded": [
+    "raw data",
+    "private prepared artifacts",
+    "complete protected gold files",
+    "identity mappings and reference keys",
+    "runtime logs and account reports",
+    "historical review excerpts",
+    "manual selection groups and keys",
+    "unfinished external reports",
+    "cache files"
+  ],
+  "delivery_version": "0.2.0",
+  "new_runtime_model_calls": 0,
+  "files": [
+    {
+      "destination": ".gitignore",
+      "kind": "updated delivery documentation/tool; original source unchanged",
+      "sha256": "627a9ce9ea4d652f424e8b7c5eb80c345aa845ae61fb3fd67ca7f00a09176f67",
+      "previous_public_sha256": "b1f2351b336fc5d2f02423705d18f8d6e712427d66299d292257c2e8ac4762aa"
+    },
+    {
+      "destination": "AGENTS.md",
+      "kind": "updated delivery documentation/tool; original source unchanged",
+      "sha256": "201097e402aa45a03c2d7b1f1f42ec7e4334f9ce5c91cdfcc6512c52b4096578",
+      "previous_public_sha256": "ff77cd644c6b825f3882366ad66946db71f002c0ef863430028afb49045820d4"
+    },
+    {
+      "destination": "B_codex_handoff/START_HERE_IT.md",
+      "source": "B_codex_handoff/START_HERE_IT.md",
+      "source_sha256": "4f5af3af1402430a1c5256004e43038f8eadb0db60b1cf15551aeb53aba0d558",
+      "sha256": "4f5af3af1402430a1c5256004e43038f8eadb0db60b1cf15551aeb53aba0d558",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "B_codex_handoff/architecture_B.dot",
+      "source": "B_codex_handoff/architecture_B.dot",
+      "source_sha256": "d0a9c83e9d92742696c16a0b47a222e4f1ef98a0aac6533701f041cf2019fbe1",
+      "sha256": "d0a9c83e9d92742696c16a0b47a222e4f1ef98a0aac6533701f041cf2019fbe1",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "B_codex_handoff/architecture_B.md",
+      "source": "B_codex_handoff/architecture_B.md",
+      "source_sha256": "9302e4d588ca0bc603431bd1a828531c790662b04c18c780ac10e54e77190f14",
+      "sha256": "9302e4d588ca0bc603431bd1a828531c790662b04c18c780ac10e54e77190f14",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "B_codex_handoff/architecture_B.png",
+      "source": "B_codex_handoff/architecture_B.png",
+      "source_sha256": "4e97317dac363c476fbd3b22295123bcac665d0c36cd77d5916db8b292da391b",
+      "sha256": "4e97317dac363c476fbd3b22295123bcac665d0c36cd77d5916db8b292da391b",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "B_codex_handoff/architecture_B.svg",
+      "source": "B_codex_handoff/architecture_B.svg",
+      "source_sha256": "173cd226ee26aa0d3645a8d17f3dbfac755c068e164f85dc707cfe1c45f73bc9",
+      "sha256": "173cd226ee26aa0d3645a8d17f3dbfac755c068e164f85dc707cfe1c45f73bc9",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "B_codex_handoff/config/project_B.json",
+      "source": "B_codex_handoff/config/project_B.json",
+      "source_sha256": "80aa565fce00fc081fd3a33fd2ca9285e29b5f608ffccc8fd429435d84a7ec79",
+      "sha256": "80aa565fce00fc081fd3a33fd2ca9285e29b5f608ffccc8fd429435d84a7ec79",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "B_codex_handoff/package_manifest.json",
+      "source": "B_codex_handoff/package_manifest.json",
+      "source_sha256": "28e0b0dc2cc63687b038d559b00dfac6730531ddc9adfa47b7dfd7eb9990bcec",
+      "sha256": "28e0b0dc2cc63687b038d559b00dfac6730531ddc9adfa47b7dfd7eb9990bcec",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "B_codex_handoff/prompts/00_codex_handoff.md",
+      "source": "B_codex_handoff/prompts/00_codex_handoff.md",
+      "source_sha256": "a6a57417339a9bc82f8a2350c5a1223b9f9783b645f049357baf7e3e3d739653",
+      "sha256": "a6a57417339a9bc82f8a2350c5a1223b9f9783b645f049357baf7e3e3d739653",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "B_codex_handoff/prompts/01_similarity_agent.md",
+      "source": "B_codex_handoff/prompts/01_similarity_agent.md",
+      "source_sha256": "7757819d71f02ecdcafef61e60de9c55d87a104a4abb2e6d371d00906d401d4b",
+      "sha256": "7757819d71f02ecdcafef61e60de9c55d87a104a4abb2e6d371d00906d401d4b",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "B_codex_handoff/prompts/02_review_evidence_agent.md",
+      "source": "B_codex_handoff/prompts/02_review_evidence_agent.md",
+      "source_sha256": "cda8e9c07cf2966fde0fbcc3418af77f945e1786394849b7aac0dedec25c6336",
+      "sha256": "cda8e9c07cf2966fde0fbcc3418af77f945e1786394849b7aac0dedec25c6336",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "B_codex_handoff/prompts/03_fit_decision_agent.md",
+      "source": "B_codex_handoff/prompts/03_fit_decision_agent.md",
+      "source_sha256": "9ebe2fa7dba87eedfc7b566c10b7bdcc1cb368267be0e171b7e5876e624c8848",
+      "sha256": "9ebe2fa7dba87eedfc7b566c10b7bdcc1cb368267be0e171b7e5876e624c8848",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "B_codex_handoff/templates/analysis_outline.md",
+      "source": "B_codex_handoff/templates/analysis_outline.md",
+      "source_sha256": "5b274f8e3c2f1ab032d1e5f818dde0740bf0fa88c320d3e72299b81ad9a1d4fa",
+      "sha256": "5b274f8e3c2f1ab032d1e5f818dde0740bf0fa88c320d3e72299b81ad9a1d4fa",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "B_codex_handoff/templates/reflection_guide.md",
+      "source": "B_codex_handoff/templates/reflection_guide.md",
+      "source_sha256": "d68bab9d0313616adef2ac50169f9fc44d1c77ac82104d13caccedfda035af02",
+      "sha256": "d68bab9d0313616adef2ac50169f9fc44d1c77ac82104d13caccedfda035af02",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "B_codex_handoff/templates/verification_record.md",
+      "source": "B_codex_handoff/templates/verification_record.md",
+      "source_sha256": "117415d8dcf9e9988e3e01bc6c55ea6ed07fbd0dc3a3608a9534a8cdd04ea8e2",
+      "sha256": "117415d8dcf9e9988e3e01bc6c55ea6ed07fbd0dc3a3608a9534a8cdd04ea8e2",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "B_codex_handoff/verification_plan_A3.md",
+      "source": "B_codex_handoff/verification_plan_A3.md",
+      "source_sha256": "772a0189713e7b560d658214da72e15cb09c974e9d12b3db57a8b179dc3ed9bc",
+      "sha256": "772a0189713e7b560d658214da72e15cb09c974e9d12b3db57a8b179dc3ed9bc",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "README.md",
+      "kind": "updated delivery documentation/tool; original source unchanged",
+      "sha256": "7d0f6608ad9659d56a4c6505a3b6894b3e84687dd9293c0f152faf014c880924",
+      "previous_public_sha256": "67477d71260c1fb8d4ebde6fcd41014a9adc05f8df093ab2b902bb80eca6ea9c"
+    },
+    {
+      "destination": "config/project_B.codex-diagnostic-six-v2.json",
+      "source": "config/project_B.codex-diagnostic-six-v2.json",
+      "source_sha256": "a695f8bba53116a26bbd302c47bfe29e035897f201d3b295af4ce86914ff313b",
+      "sha256": "a695f8bba53116a26bbd302c47bfe29e035897f201d3b295af4ce86914ff313b",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "config/project_B.codex-diagnostic-six.json",
+      "source": "config/project_B.codex-diagnostic-six.json",
+      "source_sha256": "ea9d0ac17922bdb9f5389cdcfaa62083aa0d52fe6376db284ed9f6d1bfd2c71f",
+      "sha256": "ea9d0ac17922bdb9f5389cdcfaa62083aa0d52fe6376db284ed9f6d1bfd2c71f",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "config/project_B.codex-investigation.json",
+      "source": "config/project_B.codex-investigation.json",
+      "source_sha256": "b3e9088984bef48eeddf2e69b55ab3434afacfb6e9ec3f324b817f76411b11c0",
+      "sha256": "b3e9088984bef48eeddf2e69b55ab3434afacfb6e9ec3f324b817f76411b11c0",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "config/project_B.codex-one-validation.json",
+      "source": "config/project_B.codex-one-validation.json",
+      "source_sha256": "c3a5a6417f3dd689647d7e3609cb13100fe42c437ce3683a3ce2abfcf614eba5",
+      "sha256": "c3a5a6417f3dd689647d7e3609cb13100fe42c437ce3683a3ce2abfcf614eba5",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "config/project_B.final-150-v1.json",
+      "source": "config/project_B.final-150-v1.json",
+      "source_sha256": "9b396a58be0d73f36d6213b6dca9b8573cb799a55e978e792a692eea097e8b73",
+      "sha256": "9b396a58be0d73f36d6213b6dca9b8573cb799a55e978e792a692eea097e8b73",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "config/project_B.local.example.json",
+      "source": "config/project_B.local.example.json",
+      "source_sha256": "05a73574571bb95810b22dd54001684a40239e567567025167accdf82b85aa58",
+      "sha256": "05a73574571bb95810b22dd54001684a40239e567567025167accdf82b85aa58",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "data/README.md",
+      "kind": "updated delivery documentation/tool; original source unchanged",
+      "sha256": "edf0f490cb5f3589878da18e2d3f8440e20daeb05a05b01121b98a7129d6bf6c",
+      "previous_public_sha256": "d156224c10b756ae502d6e0bbaff947780e0bbd6e9d9e15b6044ea3375e2afda"
+    },
+    {
+      "destination": "docs/ai_assistance.md",
+      "kind": "updated delivery documentation/tool; original source unchanged",
+      "sha256": "bbb29c2f7423d33f4312b90687edee1f7a9aef81831a3b1bca586a77dc505210",
+      "previous_public_sha256": "0f08968615079b3b755c815ff231986756bfbb31eb21f9eec0decee5a2ab85c9"
+    },
+    {
+      "destination": "docs/brief_scope.md",
+      "kind": "new delivery extension/documentation",
+      "sha256": "8aa8f8e804c710daf8673ac3d140843be354a48a16af00857f245bde779aba3e"
+    },
+    {
+      "destination": "docs/data_contract.md",
+      "kind": "updated delivery documentation/tool; original source unchanged",
+      "sha256": "1f501713a241245bbed388589d06003cbe826d919526d24ac7cedd1090853918",
+      "previous_public_sha256": "d9835764ce9d2fac3eda2939b7f4b84ad57904fa4f044b425f5b8102b31d4909"
+    },
+    {
+      "destination": "docs/decision_history.md",
+      "kind": "updated delivery documentation/tool; original source unchanged",
+      "sha256": "e9f6f000f7c6dd704203c063035195487ad8915c5d8236b5daf12214c8526780",
+      "previous_public_sha256": "bc76a91c67b2e231490387592218481da1508f7421bf4411c06fc963cf7ce9f2"
+    },
+    {
+      "destination": "docs/final_experiment_preparation_authorization.json",
+      "source": "docs/final_experiment_preparation_authorization.json",
+      "source_sha256": "45c1eee098e904c0d3bba4e6f619c35e594966922c910303673bab3de4e87fef",
+      "sha256": "45c1eee098e904c0d3bba4e6f619c35e594966922c910303673bab3de4e87fef",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "docs/generalisation.md",
+      "kind": "updated delivery documentation/tool; original source unchanged",
+      "sha256": "df8d0a07648fcb43d9449c24af69f1224978a7a7547b09f2b3a0fa8d4fca0080",
+      "previous_public_sha256": "e7c833aed39da158c9dfc0e3cddcfc338c60426efd5efdf50ecb537ed1c79142"
+    },
+    {
+      "destination": "docs/history/README.md",
+      "kind": "updated delivery documentation/tool; original source unchanged",
+      "sha256": "25529d87b1ddcccdba313ed28f7df0490f5e07f24810547c77d871707546dfdf",
+      "previous_public_sha256": "f5417b3f353cc6143855703a29c8e4eaa89a37f554a8840a7748d2408611cb5c"
+    },
+    {
+      "destination": "docs/history/implementation_mistakes.md",
+      "kind": "new delivery extension/documentation",
+      "sha256": "4106b6f3f53e5bd5de6d8aa3b64f5bc94a85ce19c9efd00dc42d7a5b5077b467"
+    },
+    {
+      "destination": "docs/history/implementation_plan_addenda.md",
+      "kind": "new delivery extension/documentation",
+      "sha256": "9b1a05a61fa24fca989344b6c05d1fc937c7691514b584feab7a144e0d88d967"
+    },
+    {
+      "destination": "docs/history/initial_mistakes.md",
+      "kind": "new delivery extension/documentation",
+      "sha256": "4c5f6126bae9a78c6bd57ac5264e54dd183887636c42d02f04f256ab46c7b028"
+    },
+    {
+      "destination": "docs/history/initial_plan.md",
+      "kind": "new delivery extension/documentation",
+      "sha256": "266be68492de3bb093a2249fd8ade5fa33434c1f00d8b9b4f00457851b4e73b9"
+    },
+    {
+      "destination": "docs/history/original_data_dictionary.md",
+      "kind": "new delivery extension/documentation",
+      "sha256": "353ee1ae2968872c714c7bf0fad5e9e3f46291c685e166a081d3608be7424d99"
+    },
+    {
+      "destination": "docs/privacy_and_publication.md",
+      "kind": "updated delivery documentation/tool; original source unchanged",
+      "sha256": "32bbfa5635ba55ef2f2344bfb227e3d4bff894a66d4c08a909d49cc5cf75e9b0",
+      "previous_public_sha256": "dea239a23e8a1466404de6b2d99694ee02fd344fad8982b2d0bb8631d543b891"
+    },
+    {
+      "destination": "docs/protocols/README.md",
+      "kind": "updated delivery documentation/tool; original source unchanged",
+      "sha256": "93a3caab6a3d8f4166b86e716594d9eb02773cd5e591ee5e734646bd350142ab",
+      "previous_public_sha256": "cd7d9016f99ad19db2018e1adf0b393a8eec8f9b4b02790b3fcc7899c97ed8ce"
+    },
+    {
+      "destination": "docs/protocols/diagnostic_six_protocol.md",
+      "source": "docs/diagnostic_six_protocol.md",
+      "source_sha256": "0e5fd1742d8133bfc6b2a05ca946d0e2d886bbc71bb8ffd5e5d84616d6682561",
+      "sha256": "0e5fd1742d8133bfc6b2a05ca946d0e2d886bbc71bb8ffd5e5d84616d6682561",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "docs/protocols/diagnostic_six_v2_protocol.md",
+      "source": "docs/diagnostic_six_v2_protocol.md",
+      "source_sha256": "c4792c9dc181a7453b2ee7b7b75634bcebbceabb4d2159ee901dbe0e85892e21",
+      "sha256": "c4792c9dc181a7453b2ee7b7b75634bcebbceabb4d2159ee901dbe0e85892e21",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "docs/protocols/final_150_protocol.md",
+      "source": "docs/final_150_protocol.md",
+      "source_sha256": "1475d7a61622861f424a7d64bc79410ea4373c838d7e5b5030dc662376401c45",
+      "sha256": "18683bb49a7e06a5ceaf8cf9815f38e95d0c7cd879fdc54a939306aef57a4d38",
+      "kind": "derived public copy",
+      "transformation": "Personal project directory replaced with <LOCAL_PROJECT_ROOT>; historical commands require local setup."
+    },
+    {
+      "destination": "docs/protocols/final_recovery_continuation_protocol_v1.md",
+      "source": "docs/final_recovery_continuation_protocol_v1.md",
+      "source_sha256": "b021703674c19c5a407437afa0d8279a30199cd091d4d3dbd469d9afe1951d40",
+      "sha256": "b021703674c19c5a407437afa0d8279a30199cd091d4d3dbd469d9afe1951d40",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "docs/protocols/implementation_decisions.md",
+      "source": "docs/implementation_decisions.md",
+      "source_sha256": "ab167ebd328d1ca030ed48939d8fd1296b2a96401a678348b866fa0f6e594cf9",
+      "sha256": "ab167ebd328d1ca030ed48939d8fd1296b2a96401a678348b866fa0f6e594cf9",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "docs/remaining_work.md",
+      "kind": "updated delivery documentation/tool; original source unchanged",
+      "sha256": "f451a3772a3449ba401b295da3f495b78e1c53bcd22b552f1101e010833382e4",
+      "previous_public_sha256": "3baff2b72f95f1bce8efae567027d15ef490fa6e5a5d50af4f3def07c2f7a72e"
+    },
+    {
+      "destination": "docs/reproducibility.md",
+      "kind": "updated delivery documentation/tool; original source unchanged",
+      "sha256": "f0b44c5cbb9b3c1965f8591b5fd96a36a8570d5f053933bb2e0c97f532e79443",
+      "previous_public_sha256": "9b5b7afb5f6a1072009565d0a269a6b1d6d675a9f66d4529cc874747aa03dd58"
+    },
+    {
+      "destination": "docs/student_codex_authorization.json",
+      "source": "docs/student_codex_authorization.json",
+      "source_sha256": "49aa3487928d85bdcd2fe0508291b0dda7af41e69302ad23b8cec30ac4552193",
+      "sha256": "49aa3487928d85bdcd2fe0508291b0dda7af41e69302ad23b8cec30ac4552193",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "docs/student_combined_final_scoring_authorization_v1.json",
+      "source": "docs/student_combined_final_scoring_authorization_v1.json",
+      "source_sha256": "bab5c9c3f8c0a17b5419040465bdfdd511191fd1758020cd290ad913b5ce940e",
+      "sha256": "bab5c9c3f8c0a17b5419040465bdfdd511191fd1758020cd290ad913b5ce940e",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "docs/student_diagnostic_six_authorization.json",
+      "source": "docs/student_diagnostic_six_authorization.json",
+      "source_sha256": "47dcb4c8c8e49f97f429ca227f64085621f69934b7192b4951bcdf12f616f706",
+      "sha256": "47dcb4c8c8e49f97f429ca227f64085621f69934b7192b4951bcdf12f616f706",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "docs/student_diagnostic_six_rerun_v2_authorization.json",
+      "source": "docs/student_diagnostic_six_rerun_v2_authorization.json",
+      "source_sha256": "efffb6d13addd62a27e7926c9a4258eafc5a9743f3d56d562ce912b1e4154db8",
+      "sha256": "efffb6d13addd62a27e7926c9a4258eafc5a9743f3d56d562ce912b1e4154db8",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "docs/student_final_recovery_amendment_v1.json",
+      "source": "docs/student_final_recovery_amendment_v1.json",
+      "source_sha256": "fd8fc5f70f3284847631b431b8f64be2aee4061532736a5ee3ca35521ebce80d",
+      "sha256": "fd8fc5f70f3284847631b431b8f64be2aee4061532736a5ee3ca35521ebce80d",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "examples/README.md",
+      "kind": "updated delivery documentation/tool; original source unchanged",
+      "sha256": "8eaf1cb15a42409f42beff23ee127f607a192512ebf59287996c71db1ea5e329",
+      "previous_public_sha256": "1b2779c78c138032ab9ea3cea614dbfca3afdb24cc481f7fde04bcb13f65f4bc"
+    },
+    {
+      "destination": "examples/clothing_metric/README.md",
+      "kind": "updated delivery documentation/tool; original source unchanged",
+      "sha256": "484743e125fb4b43174c6053eb75d87423a609d37b3d0ef99eade096d63fbced",
+      "previous_public_sha256": "d06c2e29b6f672e898ac13850d325a75d3a6a3d471a7bd4658b2f0954627b826"
+    },
+    {
+      "destination": "examples/clothing_metric/config.json",
+      "kind": "new delivery extension/documentation",
+      "sha256": "e894036442b896fcd5e4b5d6e815fa47ede52120a64b0040394e121fff18871b"
+    },
+    {
+      "destination": "examples/clothing_metric/synthetic_reviews.jsonl",
+      "kind": "new delivery extension/documentation",
+      "sha256": "6152427c36ff72d0ab91150406f8a71daf9717ff7b48d85d35dd56e9f4954c83"
+    },
+    {
+      "destination": "examples/footwear/README.md",
+      "kind": "updated delivery documentation/tool; original source unchanged",
+      "sha256": "e2b49062e96cc37f6feef3cbc665ccff434a0e4dfdfeff62142f18b9c51604d5",
+      "previous_public_sha256": "e19b122459d4cb5081a21221671f9ea69c7315ac414c76a53b7bd909f64376e4"
+    },
+    {
+      "destination": "examples/footwear/config.json",
+      "kind": "new delivery extension/documentation",
+      "sha256": "787e07bf54b6770bb58b4c1727160f30d6bd2cfb778f671dba84ee9c0636f368"
+    },
+    {
+      "destination": "examples/footwear/synthetic_reviews.jsonl",
+      "kind": "new delivery extension/documentation",
+      "sha256": "a1a01ac26e71715e106ace3d3fb2aa0fb2148c83c21e0c1bf49e362a710af072"
+    },
+    {
+      "destination": "figures/README.md",
+      "kind": "updated delivery documentation/tool; original source unchanged",
+      "sha256": "eae2f7d2a5739208155e68880d4b45b01042f0912720491e306902e1e57c68bf",
+      "previous_public_sha256": "ed0ef5ceaaabdf822a2983539927cf493fc8f0ee392195373989e29d5df4e732"
+    },
+    {
+      "destination": "figures/architecture.svg",
+      "source": "B_codex_handoff/architecture_B.svg",
+      "source_sha256": "173cd226ee26aa0d3645a8d17f3dbfac755c068e164f85dc707cfe1c45f73bc9",
+      "sha256": "173cd226ee26aa0d3645a8d17f3dbfac755c068e164f85dc707cfe1c45f73bc9",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "figures/baseline_comparison.svg",
+      "kind": "new delivery extension/documentation",
+      "sha256": "89d26fb9e4f466828aabd297846a5fa6772a28ad40aaa31264661082cd855620"
+    },
+    {
+      "destination": "figures/confusion_matrix.svg",
+      "kind": "new delivery extension/documentation",
+      "sha256": "d83d619d93878b71359e2a4b5fd100da2033985f1d962115828a414c76e045c3"
+    },
+    {
+      "destination": "figures/engineering_revision.svg",
+      "kind": "new delivery extension/documentation",
+      "sha256": "9536ff6b245b59ad3ac2d0b7b480621fafa01c533aa6ad629974d6964799e9fa"
+    },
+    {
+      "destination": "figures/final_outcomes.svg",
+      "kind": "new delivery extension/documentation",
+      "sha256": "06a459df00e535d495a2ce18890f300cd04faf27c7944a0d5730504d0e8ba329"
+    },
+    {
+      "destination": "figures/manual_review_summary.svg",
+      "kind": "new delivery extension/documentation",
+      "sha256": "0914e443d33470e9a1022a37986ba3b22ab6398d4daf40c83fa7a4ce5731c72e"
+    },
+    {
+      "destination": "fit_b/__init__.py",
+      "source": "fit_b/__init__.py",
+      "source_sha256": "b0fdc3627625697b882b373d8868cf4ecde095fee1ab1160b1c01ef4e79e9fd8",
+      "sha256": "b0fdc3627625697b882b373d8868cf4ecde095fee1ab1160b1c01ef4e79e9fd8",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "fit_b/__main__.py",
+      "source": "fit_b/__main__.py",
+      "source_sha256": "fbe7a952eef7877a08f5cf3fc5147a20ac710eb26b49c0da86ba65dcde38cd69",
+      "sha256": "fbe7a952eef7877a08f5cf3fc5147a20ac710eb26b49c0da86ba65dcde38cd69",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "fit_b/codex_case.py",
+      "source": "fit_b/codex_case.py",
+      "source_sha256": "4e67757044e9b7d3d40e98a6b03941d5800f2e4223ff82ab795da02acbea838f",
+      "sha256": "4e67757044e9b7d3d40e98a6b03941d5800f2e4223ff82ab795da02acbea838f",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "fit_b/codex_native.py",
+      "source": "fit_b/codex_native.py",
+      "source_sha256": "2637deb6e2187c878810f36d8eb14cbb2a4b206044bf02e6862d2771d076cde2",
+      "sha256": "2637deb6e2187c878810f36d8eb14cbb2a4b206044bf02e6862d2771d076cde2",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "fit_b/codex_support.py",
+      "source": "fit_b/codex_support.py",
+      "source_sha256": "70f8a9a47673d6c1c6d2de6addd4d7e9e29aeb21f78eef689f101615eb68cb4f",
+      "sha256": "b18fad21158003f4fbe552e24e8e2d0205165b634ab7c735074efd48840df9bb",
+      "kind": "derived public copy",
+      "transformation": "Only the machine-specific SDK discovery path is expressed relative to Path.home(); no frozen original changed. This copy is not hash-identical to frozen experiment source."
+    },
+    {
+      "destination": "fit_b/common.py",
+      "source": "fit_b/common.py",
+      "source_sha256": "794a6ca7ec66029d867652e93b98b846db6d16b6ab998d52be605cec7fe981bd",
+      "sha256": "794a6ca7ec66029d867652e93b98b846db6d16b6ab998d52be605cec7fe981bd",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "fit_b/contracts.py",
+      "source": "fit_b/contracts.py",
+      "source_sha256": "18de6cb5b7574a9772f0a53c8012669034ac4d45deeca8eaf4d68d636fe2f0b7",
+      "sha256": "18de6cb5b7574a9772f0a53c8012669034ac4d45deeca8eaf4d68d636fe2f0b7",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "fit_b/data.py",
+      "source": "fit_b/data.py",
+      "source_sha256": "f7f13e4bb876ffc7fd5639ba2b992b3b78f4dc85e522ea9ecbbf66029a3738b3",
+      "sha256": "f7f13e4bb876ffc7fd5639ba2b992b3b78f4dc85e522ea9ecbbf66029a3738b3",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "fit_b/deidentify.py",
+      "source": "fit_b/deidentify.py",
+      "source_sha256": "525d2a1113c2d6fa2f3f32399a04603a4fce1447e6bf231e27979973df5aa845",
+      "sha256": "525d2a1113c2d6fa2f3f32399a04603a4fce1447e6bf231e27979973df5aa845",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "fit_b/evidence.py",
+      "source": "fit_b/evidence.py",
+      "source_sha256": "bb9e5758caba9343cd3009155603552e8f6291b38b79d54afbf56272c0fc84bd",
+      "sha256": "bb9e5758caba9343cd3009155603552e8f6291b38b79d54afbf56272c0fc84bd",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "fit_b/recompute.py",
+      "source": "fit_b/recompute.py",
+      "source_sha256": "bbea49b4a3086691f92cac975c3d3cc4efea8f0a57f1baac3228066f14310c5c",
+      "sha256": "bbea49b4a3086691f92cac975c3d3cc4efea8f0a57f1baac3228066f14310c5c",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "fit_b/report.py",
+      "source": "fit_b/report.py",
+      "source_sha256": "c6c2dfbb9ff405497697211f65f76f7e595834c8071189b5a660c1374a0931bb",
+      "sha256": "c6c2dfbb9ff405497697211f65f76f7e595834c8071189b5a660c1374a0931bb",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "fit_b/runtime.py",
+      "source": "fit_b/runtime.py",
+      "source_sha256": "d5a7ac71eb61494198a71db9703b7211f5cbc9cccb3002dc7d41bdb0638b7e55",
+      "sha256": "d5a7ac71eb61494198a71db9703b7211f5cbc9cccb3002dc7d41bdb0638b7e55",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "fit_b/score.py",
+      "source": "fit_b/score.py",
+      "source_sha256": "56ceae7b29172b89b5c0bea1a74cc664befd1b9c6f3272f076bdff2f46edd567",
+      "sha256": "56ceae7b29172b89b5c0bea1a74cc664befd1b9c6f3272f076bdff2f46edd567",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "fit_b/workbook_data.py",
+      "source": "fit_b/workbook_data.py",
+      "source_sha256": "5d3949f7c32ef87ee378283ac4c2df874823716fe7b2d65ad9cb8ffc599b764f",
+      "sha256": "5d3949f7c32ef87ee378283ac4c2df874823716fe7b2d65ad9cb8ffc599b764f",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "fit_b_continuation/__init__.py",
+      "source": "fit_b_continuation/__init__.py",
+      "source_sha256": "4e67d8d86238698b347fbb927f2236d91d3aff4bfff683a2f2f0bb7825dbe8c8",
+      "sha256": "4e67d8d86238698b347fbb927f2236d91d3aff4bfff683a2f2f0bb7825dbe8c8",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "fit_b_continuation/ledger.py",
+      "source": "fit_b_continuation/ledger.py",
+      "source_sha256": "698ac7fefb7fc833c1b3d0447e06991ea4e3fc96d016c1c05cee87e2807ae054",
+      "sha256": "698ac7fefb7fc833c1b3d0447e06991ea4e3fc96d016c1c05cee87e2807ae054",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "fit_b_final/__init__.py",
+      "source": "fit_b_final/__init__.py",
+      "source_sha256": "bf9fd966e2c6577f33ece1253a0d1bf7659c66d37ffe576221b7f5823d861e47",
+      "sha256": "bf9fd966e2c6577f33ece1253a0d1bf7659c66d37ffe576221b7f5823d861e47",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "fit_b_final/native.py",
+      "source": "fit_b_final/native.py",
+      "source_sha256": "a1cca41a75aa8a6e31a7d94c24fac4710d330cb2d69593511d18f2782a84b7a4",
+      "sha256": "a1cca41a75aa8a6e31a7d94c24fac4710d330cb2d69593511d18f2782a84b7a4",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "fit_b_final/runner.py",
+      "source": "fit_b_final/runner.py",
+      "source_sha256": "27b55925db67ac3287c963601830cc653ce6ba9af154a5c871faf3c1e69f7558",
+      "sha256": "27b55925db67ac3287c963601830cc653ce6ba9af154a5c871faf3c1e69f7558",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "fit_b_final/store.py",
+      "source": "fit_b_final/store.py",
+      "source_sha256": "47021013ff958093b537c1fd4948d8611451060e75fbfa12ca81424ab071ad5b",
+      "sha256": "47021013ff958093b537c1fd4948d8611451060e75fbfa12ca81424ab071ad5b",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "fit_b_v2/__init__.py",
+      "source": "fit_b_v2/__init__.py",
+      "source_sha256": "659e120e3a4dfcd7e23089aaada2928eee5fed11ec284cb3e7d947ee9e6f9392",
+      "sha256": "659e120e3a4dfcd7e23089aaada2928eee5fed11ec284cb3e7d947ee9e6f9392",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "fit_b_v2/contracts.py",
+      "source": "fit_b_v2/contracts.py",
+      "source_sha256": "d650cc6455e752e14dc6fb0e778ac4a693bf4dc0dec9e98b0fd295682b6e0814",
+      "sha256": "d650cc6455e752e14dc6fb0e778ac4a693bf4dc0dec9e98b0fd295682b6e0814",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "fit_b_v2/runtime.py",
+      "source": "fit_b_v2/runtime.py",
+      "source_sha256": "30092507a0fabd7d4c322dcef12b02ce8f66e5aa2745862a67e407cb82b32b39",
+      "sha256": "30092507a0fabd7d4c322dcef12b02ce8f66e5aa2745862a67e407cb82b32b39",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "mistakes.md",
+      "kind": "new delivery extension/documentation",
+      "sha256": "8a047680bc7b3b48e4ccea85dc7d674b664497d7712d92952fa326fde3e6a222"
+    },
+    {
+      "destination": "plan.md",
+      "kind": "new delivery extension/documentation",
+      "sha256": "e97cb6ca92ee1348cf19473fcef6f233e44abef4624391736b5a0012efd37052"
+    },
+    {
+      "destination": "portable_fit/__init__.py",
+      "kind": "new delivery extension/documentation",
+      "sha256": "161c4b3f9202227735d769acbaf9286941f390501025439beb87d7d91292e0ef"
+    },
+    {
+      "destination": "portable_fit/__main__.py",
+      "kind": "new delivery extension/documentation",
+      "sha256": "98fc3d4bc8b812d89df9d5c4dbbacf4558987a350fc7176cd21caf2f12cf13c0"
+    },
+    {
+      "destination": "portable_fit/core.py",
+      "kind": "updated delivery documentation/tool; original source unchanged",
+      "sha256": "a6efeeab8b84680914f831ae5cf7df42953fa2d4c5fead700c41b7c06320a9f9",
+      "previous_public_sha256": "1fa9da5787858d11442826d51a9a4d30f6e0dc8f306587e82e4655bf1646e89b"
+    },
+    {
+      "destination": "portable_fit/workflow.py",
+      "kind": "new delivery extension/documentation",
+      "sha256": "c15a1fb714a0dce1adddf9f7881804e07a411c34ac77bac1d902afabdac0d89f"
+    },
+    {
+      "destination": "prompts/v2/A2.md",
+      "source": "prompts/v2/A2.md",
+      "source_sha256": "52d0a3c2215e2a179fc2ac0a2fa552e60d5bb6529da4ed0f6ac8420ed8e27a49",
+      "sha256": "52d0a3c2215e2a179fc2ac0a2fa552e60d5bb6529da4ed0f6ac8420ed8e27a49",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "provenance/README.md",
+      "kind": "updated delivery documentation/tool; original source unchanged",
+      "sha256": "f0c3d4af1a3645af110376d4f03be5cb6c07522cfc56b73998df6553477e26bb",
+      "previous_public_sha256": "c2c7b3295e7ddd6de8c5976b75b995cf5ca64e371dbd11e6481e017583502259"
+    },
+    {
+      "destination": "provenance/brief_scope_update_checks.json",
+      "kind": "new delivery extension/documentation",
+      "sha256": "36899e501afe733ce438cac3cda1a05d01e7282a16bcfed22dedb6105860335d"
+    },
+    {
+      "destination": "provenance/clean_copy_checks.json",
+      "kind": "updated delivery documentation/tool; original source unchanged",
+      "sha256": "597cb63f315ac451b9a350d2af0e6a8dceb424914d640a16b9b5fc9574f29985",
+      "previous_public_sha256": "d10840e1d2edca35ee6789482628c4f7af8948451baa686088b5042740b1a070"
+    },
+    {
+      "destination": "provenance/completion_checks.json",
+      "kind": "new delivery extension/documentation",
+      "sha256": "2c679492048f885de0cbd2b0d4feac33398d0c9f449ebc3e831b0356541e8cfc"
+    },
+    {
+      "destination": "provenance/documentation_sources.json",
+      "kind": "new delivery extension/documentation",
+      "sha256": "7ceb15f1fd648a8a5dc38c293081544bac962b587eece4ffc7b34339f5e91537"
+    },
+    {
+      "destination": "provenance/documentation_update_checks.json",
+      "kind": "new delivery extension/documentation",
+      "sha256": "15a3ee550ca0ad4815381f8a52612351d16efb49b6e3ed2add8c3e4000b70ef6"
+    },
+    {
+      "destination": "provenance/evidence_sources.json",
+      "kind": "new delivery extension/documentation",
+      "sha256": "33ffa8fc1f99248a64488fae6cfa57824f65016148f1a9a4ceb6c3fce10c6049"
+    },
+    {
+      "destination": "provenance/figure_sources.json",
+      "kind": "new delivery extension/documentation",
+      "sha256": "9fb28eac880cb7149e1baa1dd729dfe69b5d4117b78111aadac7c55559d94dff"
+    },
+    {
+      "destination": "provenance/packaging_checks.json",
+      "kind": "new packaging verification",
+      "sha256": "5c181569255d0cf49d43ac804f72e42d4308be2cbed2033ceef4dfcfe39b7d86"
+    },
+    {
+      "destination": "provenance/publication_manifest.v1.json",
+      "kind": "new delivery extension/documentation",
+      "sha256": "3bdd87df64f240b7701cb7275361e31d128bae31a6cb133fc728e8c2fb3d02b0"
+    },
+    {
+      "destination": "provenance/reflection_approval.json",
+      "kind": "new delivery extension/documentation",
+      "sha256": "6351a83c6e16abc09ab8ebc3ce52b6e3dcbfc254b0b5f257e2ce1777c0f83bdf"
+    },
+    {
+      "destination": "provenance/reflection_installation_checks.json",
+      "kind": "new delivery extension/documentation",
+      "sha256": "60e2576f740bc65325d17345a60a31091009d2b1552778ecc08230ccca577011"
+    },
+    {
+      "destination": "provenance/reflection_integration_checks.json",
+      "kind": "new delivery extension/documentation",
+      "sha256": "a5d7de67bc8902d45540ffac58200360c50ff57982b20e56734095dfe7d3f19b"
+    },
+    {
+      "destination": "provenance/reflection_scaffold_checks.json",
+      "kind": "new delivery extension/documentation",
+      "sha256": "eeb139ce99ad1306219650c3d9e4ad82305b4273fb432408e6f0ee02cc0b623c"
+    },
+    {
+      "destination": "pyproject.toml",
+      "kind": "new delivery extension/documentation",
+      "sha256": "37c9046c4c19305126571021d8a6810c8309827f14e6f4e903e694a7bbd63144"
+    },
+    {
+      "destination": "reports/README.md",
+      "kind": "updated delivery documentation/tool; original source unchanged",
+      "sha256": "518d04eab473cd8b69f3f0a44fd8df3189d10beaa91ad908821cc22ee43a36ac",
+      "previous_public_sha256": "6e3890cc74a49ddfc3a689192fab2357660257a80bb8832a9c130918f7c495be"
+    },
+    {
+      "destination": "reports/analysis.md",
+      "kind": "updated delivery documentation/tool; original source unchanged",
+      "sha256": "4878304718a24c53d2c471eff95669a5adfc9c42559b3a38a055b759aca4eebe",
+      "previous_public_sha256": "3a87301fa77d069beab2d63753e557af23efee7d963f699ba420efe64e336d1c"
+    },
+    {
+      "destination": "reports/error_analysis.md",
+      "kind": "updated delivery documentation/tool; original source unchanged",
+      "sha256": "f9f6f6b4ca9ba3e8ea707c1c41d87ad9e75c7165fc88181b0f23c309bb9a0278",
+      "previous_public_sha256": "2b82f69b05841d84442e5e861478c2763f9de3b27f4c308177fedd8a17a57e49"
+    },
+    {
+      "destination": "reports/manual_review.md",
+      "kind": "updated delivery documentation/tool; original source unchanged",
+      "sha256": "e5b1796851a3e96e6cf402c4971b1f502c6e7b13f245b394460bc6f00b717bdb",
+      "previous_public_sha256": "be3de2627d5a14edd7f958ff7af0aa276924abd0adfa157031edab730d0ee91c"
+    },
+    {
+      "destination": "reports/reflection.md",
+      "kind": "updated delivery documentation/tool; original source unchanged",
+      "sha256": "a400b99ad7c3536a781c1cfbde2932f9be9bbb46706b8e4ea07018e5da2675c7",
+      "previous_public_sha256": "93d2de9e1746ec956ef3b9b8e2dd55b5419c409cd0222b2449288fd0c058d6b8"
+    },
+    {
+      "destination": "reports/reflection.pdf",
+      "kind": "updated delivery documentation/tool; original source unchanged",
+      "sha256": "5b8c35f3d2dac3fa528c8b74c91054181ba8f7b26bbff73a55ee9f21d60ee134",
+      "previous_public_sha256": "a2673cda36bb0444077900d9c93bf6abe57dbc118454854aa7bdf65fd6ea0dab"
+    },
+    {
+      "destination": "requirements-runtime.txt",
+      "source": "requirements-runtime.txt",
+      "source_sha256": "7c0b3e5c0383631a19e374cfeb7690de1396f94738fb5caae9ec5c213131d38b",
+      "sha256": "7c0b3e5c0383631a19e374cfeb7690de1396f94738fb5caae9ec5c213131d38b",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "results/README.md",
+      "kind": "updated delivery documentation/tool; original source unchanged",
+      "sha256": "b95e6aaefb1dd4145d023bba98d93ca1500fee4b4d32de01cdc79939a31e3476",
+      "previous_public_sha256": "a29adf521b884ceec51aae5ea005bc7a0bcc463450cbfb77f16053d39b9185e2"
+    },
+    {
+      "destination": "results/data_preparation/column_audit.csv",
+      "kind": "new delivery extension/documentation",
+      "sha256": "80da1cdbdd435672621c582f5b1a3b4dd8d32d848008f3db09d7392d473d7984"
+    },
+    {
+      "destination": "results/data_preparation/initial_audit.json",
+      "kind": "new delivery extension/documentation",
+      "sha256": "303b2de1bff524e9f928403244c82ab79c461fad11dd31552e577b3f4d4fb80f"
+    },
+    {
+      "destination": "results/data_preparation/preparation_summary.json",
+      "kind": "new delivery extension/documentation",
+      "sha256": "b477dd306b40d26912ba24a143a4324672ec0c6c133d457d2ce867e7064336e2"
+    },
+    {
+      "destination": "results/data_preparation/validation_coverage.json",
+      "kind": "new delivery extension/documentation",
+      "sha256": "61c9feb08f5572bd57700bb8e6138d628a414c019913afb38a39742a8f2117b5"
+    },
+    {
+      "destination": "results/engineering_validation/a2_diagnosis_summary.json",
+      "kind": "new delivery extension/documentation",
+      "sha256": "d3304c1ff4a50a12cf309f55b24756cf26bdb86b5191efd76e5739b46a078f15"
+    },
+    {
+      "destination": "results/engineering_validation/a2_v2_saved_check.json",
+      "kind": "derived public copy",
+      "sha256": "313656b4b046a04f322d4dc4664e290ba3935c552936201ee254be6f185b94b3",
+      "source": "results/codex-diagnostic-six-v2-control/software_checks.json",
+      "source_sha256": "33b98f225f2e3e9c1b4809655138c871491f59a00a692e193c350505e8b957f7",
+      "transformation": "Only scalar check status/count fields retained; original machine paths and hash inventories omitted."
+    },
+    {
+      "destination": "results/engineering_validation/combined_scoring_saved_check.json",
+      "kind": "derived public copy",
+      "sha256": "a278a5324413fe6f4ec8cd6cd238cc9de710e7e189b9ae43942672888e0893d8",
+      "source": "results/final-150-combined-scoring-software-v1/software_checks.json",
+      "source_sha256": "31138f1645eb8965ccb3d91c86c8ab5b39245d2a03373d7a60f68b969e6e65e3",
+      "transformation": "Only scalar check status/count fields retained; original machine paths and hash inventories omitted."
+    },
+    {
+      "destination": "results/engineering_validation/continuation_saved_check.json",
+      "kind": "derived public copy",
+      "sha256": "b6ce9eaf3d0b6fd9bcbb6897c20960225b69b19e7679c243cb1171115eebdb9c",
+      "source": "results/final-continuation-preparation-v1/software_checks.json",
+      "source_sha256": "ad847b9456cb8a3e56ce6658847c8b15fabd37bee92215adabd4d69ebdf6329a",
+      "transformation": "Only scalar check status/count fields retained; original machine paths and hash inventories omitted."
+    },
+    {
+      "destination": "results/engineering_validation/final_runner_saved_check.json",
+      "kind": "derived public copy",
+      "sha256": "5f69af951478c264971d19a911e2c3c570123ab11ff4788bab71b337091e828d",
+      "source": "results/final-experiment-preparation-v1/software_checks.json",
+      "source_sha256": "38da7f26e2f1938c6491ffb1b818c490ff054fa53fae866fdc8add589eef730e",
+      "transformation": "Only scalar check status/count fields retained; original machine paths and hash inventories omitted."
+    },
+    {
+      "destination": "results/engineering_validation/native_adapter_saved_check.json",
+      "kind": "derived public copy",
+      "sha256": "a324100a310ae3f58766d48eb2514c652c72ca7ac92b9bf7d4f60dcec87650d5",
+      "source": "results/codex-native-software-v4/checks.json",
+      "source_sha256": "cf61978a0fc97501c7acb676e67d9007b216a323c46bcbc247d89c4c367bfdf9",
+      "transformation": "Only scalar check status/count fields retained; original machine paths and hash inventories omitted."
+    },
+    {
+      "destination": "results/engineering_validation/pipeline_saved_check.json",
+      "kind": "derived public copy",
+      "sha256": "ec3a140f9590bf1105c6fd2f1b4d4194eb444db86dc3697970559af984929b5b",
+      "source": "results/software_checks/test_summary.json",
+      "source_sha256": "74911a6445ba7c339bccea9539cc7ae716bf6e7c54a6371300fe542dbdaf0740",
+      "transformation": "Only scalar check status/count fields retained; original machine paths and hash inventories omitted."
+    },
+    {
+      "destination": "results/engineering_validation/v1_v2_summary.json",
+      "source": "results/codex-diagnostic-six-v2/v1_v2_summary.json",
+      "source_sha256": "b5cbb4273592ebd76eb78ecf0a227a593be61fcdc511dbc47d1fe9bf56e166e7",
+      "sha256": "b5cbb4273592ebd76eb78ecf0a227a593be61fcdc511dbc47d1fe9bf56e166e7",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "results/final_experiment/all_methods_per_class.csv",
+      "source": "results/final-150-combined-scoring-v1/all_methods_per_class.csv",
+      "source_sha256": "181f5a4de7a837c108d659014df61e3eb02aff15acd13d7cf3a2e79c87c28768",
+      "sha256": "181f5a4de7a837c108d659014df61e3eb02aff15acd13d7cf3a2e79c87c28768",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "results/final_experiment/baselines.json",
+      "source": "results/final-150-combined-scoring-v1/baselines.json",
+      "source_sha256": "e50102cb3d1a25fb89b934ccf93a7b683337b10cb960549b7fc476167f528885",
+      "sha256": "e50102cb3d1a25fb89b934ccf93a7b683337b10cb960549b7fc476167f528885",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "results/final_experiment/confusion.csv",
+      "source": "results/final-150-combined-scoring-v1/confusion.csv",
+      "source_sha256": "1ec291b49d883c39a2102577e638d87981e162872ea06c9d67f11210f5e63e0b",
+      "sha256": "1ec291b49d883c39a2102577e638d87981e162872ea06c9d67f11210f5e63e0b",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "results/final_experiment/method_comparison.csv",
+      "source": "results/final-150-combined-scoring-v1/method_comparison.csv",
+      "source_sha256": "83f280cd6add94266186ff2b7ce9b1553dc454cebdb366bac4dc341053b04215",
+      "sha256": "83f280cd6add94266186ff2b7ce9b1553dc454cebdb366bac4dc341053b04215",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "results/final_experiment/metric_recomputation.json",
+      "source": "results/final-150-combined-scoring-v1/metric_recomputation.json",
+      "source_sha256": "498e78b160bfb9b88232b6a85e311707839de1d0ad53a7d44aae82469291044e",
+      "sha256": "498e78b160bfb9b88232b6a85e311707839de1d0ad53a7d44aae82469291044e",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "results/final_experiment/metrics.csv",
+      "source": "results/final-150-combined-scoring-v1/metrics.csv",
+      "source_sha256": "b07af512939521e09edf0396411908b41235faf01e1f1c35eb5520f86114343a",
+      "sha256": "b07af512939521e09edf0396411908b41235faf01e1f1c35eb5520f86114343a",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "results/final_experiment/metrics.json",
+      "source": "results/final-150-combined-scoring-v1/metrics.json",
+      "source_sha256": "006fc034c24a47ecf2593b4da92074b0b38a29cb43d8f5995a1c951d06d9f10d",
+      "sha256": "006fc034c24a47ecf2593b4da92074b0b38a29cb43d8f5995a1c951d06d9f10d",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "results/final_experiment/per_class.csv",
+      "source": "results/final-150-combined-scoring-v1/per_class.csv",
+      "source_sha256": "b4d5959a10846de35829ff0b1e9ad47a28bc9fc76534e5e2d3a594cf93de926d",
+      "sha256": "b4d5959a10846de35829ff0b1e9ad47a28bc9fc76534e5e2d3a594cf93de926d",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "results/final_experiment/resource_use_known_plus_unknown.json",
+      "source": "results/final-150-combined-scoring-v1/resource_use_known_plus_unknown.json",
+      "source_sha256": "832f502b18e20ef05201c1c140943448a6cdc311c09eb5f58f96941e8ff17244",
+      "sha256": "832f502b18e20ef05201c1c140943448a6cdc311c09eb5f58f96941e8ff17244",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "results/final_experiment/separate_recomputation_agreement.csv",
+      "source": "results/final-150-combined-scoring-v1/separate_recomputation_agreement.csv",
+      "source_sha256": "018d97191830cef2dfcb9e0d890e92f4599a61ed6df6cfb5718dbea761f71d9d",
+      "sha256": "018d97191830cef2dfcb9e0d890e92f4599a61ed6df6cfb5718dbea761f71d9d",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "results/final_experiment/separate_recomputation_verification.json",
+      "source": "results/final-150-combined-scoring-v1/separate_recomputation_verification.json",
+      "source_sha256": "7b91a2bfdd2ebadac04168a2d0387cc655492efc42e500120bdce29588ccf252",
+      "sha256": "7b91a2bfdd2ebadac04168a2d0387cc655492efc42e500120bdce29588ccf252",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "results/manual_review/recorded_outcomes.json",
+      "kind": "derived public copy",
+      "sha256": "4da393d000df2137e10ae1a4977167ef4f181f1a4afb9bbc0e907ea6dec895b3",
+      "sources": [
+        {
+          "source": "outputs/manual-review-pack-v1/reveal_key/card_01_C_outcome.json",
+          "source_sha256": "28fc257a1d9fc8004dd10802ec2e9777422dad10d5da90baf2bee76013e55300"
+        },
+        {
+          "source": "outputs/manual-review-pack-v1/reveal_key/card_02_C_outcome.json",
+          "source_sha256": "379262a0fa6037bca0d31570e23b60fb6920b10fc7c97d39c4c2027557075e04"
+        },
+        {
+          "source": "outputs/manual-review-pack-v1/reveal_key/card_03_C_outcome.json",
+          "source_sha256": "fe76db08857361b1b72f92b9a03d3e7ff05ab96741cfca144ccf7a39c23e3d47"
+        },
+        {
+          "source": "outputs/manual-review-pack-v1/reveal_key/card_04_C_outcome.json",
+          "source_sha256": "1c45a7bf78b4c2d2917540a628c8681398cc0aeda1f99d81e6b14116db39af97"
+        },
+        {
+          "source": "outputs/manual-review-pack-v1/reveal_key/card_05_C_outcome.json",
+          "source_sha256": "19ae6d2e30f19be63ccabc808a1b288bbff302902427f52d520b210ac9cd626d"
+        },
+        {
+          "source": "outputs/manual-review-pack-v1/reveal_key/card_06_C_outcome.json",
+          "source_sha256": "b04671d03bd25ec1306b5e43b9d961b65261301a23eb92cfa38707119e0fde79"
+        },
+        {
+          "source": "outputs/manual-review-pack-v1/reveal_key/card_07_C_outcome.json",
+          "source_sha256": "19fedc1d8b48b9e69d707172f6c7159c175c1d9c7ae9d08d501d16782a0a15fb"
+        },
+        {
+          "source": "outputs/manual-review-pack-v1/reveal_key/card_08_C_outcome.json",
+          "source_sha256": "d9893fde05ce26b555cc7e4ddc8aaa985a458f8e9220ca158b11abcdf07658d7"
+        }
+      ],
+      "transformation": "Only already revealed card outcomes and saved A3 prediction/status retained. No score recomputation or selection group copied."
+    },
+    {
+      "destination": "results/manual_review/student_reviews.csv",
+      "kind": "derived public copy",
+      "sha256": "d6b0dc21cef627a66f2fc7296cbe7b729544545c09293e2c66310f730dfad17b",
+      "source": "outputs/manual-review-pack-v1/review_cards.csv",
+      "source_sha256": "513d957634f9765700d57801ac95841c4a575308d143ae8cc88a8b53fe4fc800",
+      "transformation": "Only card identity and completed approved student fields retained; values unchanged; packet paths and unused fields omitted."
+    },
+    {
+      "destination": "schemas/A1.json",
+      "source": "schemas/A1.json",
+      "source_sha256": "35f3c5a2f48378c398faff4baec9ee5c294d390f76cb0524bc36ba930efb76a0",
+      "sha256": "35f3c5a2f48378c398faff4baec9ee5c294d390f76cb0524bc36ba930efb76a0",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "schemas/A2.json",
+      "source": "schemas/A2.json",
+      "source_sha256": "6bab343ecb31751d9c321d74c5f7ba837afe65d768c257f9e48ae510d5eca8d0",
+      "sha256": "6bab343ecb31751d9c321d74c5f7ba837afe65d768c257f9e48ae510d5eca8d0",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "schemas/A3.json",
+      "source": "schemas/A3.json",
+      "source_sha256": "e71dba7167481d05f72dc88a645b30f7aa1d428fb72f1e9cde38d9a2608fe52f",
+      "sha256": "e71dba7167481d05f72dc88a645b30f7aa1d428fb72f1e9cde38d9a2608fe52f",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "schemas/v2/A2.json",
+      "source": "schemas/v2/A2.json",
+      "source_sha256": "79f4abc15b58624900de5063f357671b139704bf9fdb1ff4ff2566d39ba3dfa5",
+      "sha256": "79f4abc15b58624900de5063f357671b139704bf9fdb1ff4ff2566d39ba3dfa5",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "src/01_audit_data.py",
+      "kind": "new delivery extension/documentation",
+      "sha256": "43fcca761c3cc14ba1ce59598d0189c69c6e289a192e97103a13d2ea09eea3ae"
+    },
+    {
+      "destination": "src/02_verify_audit.py",
+      "kind": "new delivery extension/documentation",
+      "sha256": "e8c66752681ee6d22adebc45cde018ff69fc7cced7e84987ef48cdb95f5ace13"
+    },
+    {
+      "destination": "tests/native_fixture_server.py",
+      "source": "tests/native_fixture_server.py",
+      "source_sha256": "93078539383f48fa2019229e580735e37b0ab327a8c2444f5495d6e79c4ea1b2",
+      "sha256": "93078539383f48fa2019229e580735e37b0ab327a8c2444f5495d6e79c4ea1b2",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tests/test_a2_v2.py",
+      "source": "tests/test_a2_v2.py",
+      "source_sha256": "c57b5b9ed959a1318bfbc833755745153d6894d68d3e236817d26156f3ef5654",
+      "sha256": "c57b5b9ed959a1318bfbc833755745153d6894d68d3e236817d26156f3ef5654",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tests/test_codex_native.py",
+      "source": "tests/test_codex_native.py",
+      "source_sha256": "4a31d0bb3134002fd7b56b2de319a2eb8555ea8643b03f97b967a8f9b53aafd2",
+      "sha256": "4a31d0bb3134002fd7b56b2de319a2eb8555ea8643b03f97b967a8f9b53aafd2",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tests/test_codex_support.py",
+      "source": "tests/test_codex_support.py",
+      "source_sha256": "90a975942ce4d3e7be28540c3957a6ca99a860e7ddb82a945daacd4567641c3e",
+      "sha256": "90a975942ce4d3e7be28540c3957a6ca99a860e7ddb82a945daacd4567641c3e",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tests/test_combined_scoring.py",
+      "source": "tests/test_combined_scoring.py",
+      "source_sha256": "5ee11bd1a618ba3afc9c7ae2710d1a0a9c1bd8f3a3f3ff8145017c0dcd75a8d8",
+      "sha256": "5ee11bd1a618ba3afc9c7ae2710d1a0a9c1bd8f3a3f3ff8145017c0dcd75a8d8",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tests/test_diagnostic_pilot.py",
+      "source": "tests/test_diagnostic_pilot.py",
+      "source_sha256": "4a3fd08502d66824d5b9d3d5ae0fc58d19d7af26a6c16c61227f3bf4e2193152",
+      "sha256": "4a3fd08502d66824d5b9d3d5ae0fc58d19d7af26a6c16c61227f3bf4e2193152",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tests/test_final_continuation.py",
+      "source": "tests/test_final_continuation.py",
+      "source_sha256": "d0ad9af3170729fe99c0cf4e0db6242de320a9cdd9b361a75e4c57fd4f5674af",
+      "sha256": "d0ad9af3170729fe99c0cf4e0db6242de320a9cdd9b361a75e4c57fd4f5674af",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tests/test_final_experiment.py",
+      "source": "tests/test_final_experiment.py",
+      "source_sha256": "9692d8c11c145bd8ab1944cdab911670f97e598d67a8506810f04dabe7f7ad20",
+      "sha256": "9692d8c11c145bd8ab1944cdab911670f97e598d67a8506810f04dabe7f7ad20",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tests/test_pilot_usage_diagnosis.py",
+      "source": "tests/test_pilot_usage_diagnosis.py",
+      "source_sha256": "caf010f2898cccc88a05829b53bd7ae14334f0d7c652419d7d0769d4bd2e9147",
+      "sha256": "caf010f2898cccc88a05829b53bd7ae14334f0d7c652419d7d0769d4bd2e9147",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tests/test_pipeline.py",
+      "source": "tests/test_pipeline.py",
+      "source_sha256": "4fb3f28de483aa547fd037e84ac7e4b154ca117272023c780511514d7318441d",
+      "sha256": "4fb3f28de483aa547fd037e84ac7e4b154ca117272023c780511514d7318441d",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tests/test_portable_fit.py",
+      "kind": "updated delivery documentation/tool; original source unchanged",
+      "sha256": "31cd70ac654d50fa02ccbca705bc15e024117b99c0e13663997c6663a4bd28e6",
+      "previous_public_sha256": "3300c0292f8828815f5bb2f3d44352fc43834a468a8719b95fdc7f4b23a7dec3"
+    },
+    {
+      "destination": "tests/test_validation_coverage_audit.py",
+      "source": "tests/test_validation_coverage_audit.py",
+      "source_sha256": "1f9ba80285cb7d9f71cf424bf8b59fb20775e6da70ccbc6988abf0b395037066",
+      "sha256": "1f9ba80285cb7d9f71cf424bf8b59fb20775e6da70ccbc6988abf0b395037066",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tools/audit_diagnostic_execution.py",
+      "source": "tools/audit_diagnostic_execution.py",
+      "source_sha256": "7ead7076017673630284ed92adac2dab2cd250884cda5dc4cd826e9134581178",
+      "sha256": "7ead7076017673630284ed92adac2dab2cd250884cda5dc4cd826e9134581178",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tools/audit_frozen_final_recovery.py",
+      "source": "tools/audit_frozen_final_recovery.py",
+      "source_sha256": "b6c10d37dd00ca5e9b931df9fdb35b64a171157dfb7a4b1e0f836d541290d662",
+      "sha256": "b6c10d37dd00ca5e9b931df9fdb35b64a171157dfb7a4b1e0f836d541290d662",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tools/audit_validation_coverage.py",
+      "source": "tools/audit_validation_coverage.py",
+      "source_sha256": "ad65f89ef4b85321a54755bf0f384f732c738a70fa512712f5a1bc5161582b49",
+      "sha256": "ad65f89ef4b85321a54755bf0f384f732c738a70fa512712f5a1bc5161582b49",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tools/build_delivery_copy.py",
+      "kind": "derived packaging source",
+      "sha256": "39a089df90b0bfce01babf4e5b37454ebc29a0a5dbc2b3633613a3aa47a2c861",
+      "transformation": "Local source/destination paths replaced by required CLI arguments; SDK discovery-path matching uses a non-identifying pattern."
+    },
+    {
+      "destination": "tools/build_manual_review_summary.py",
+      "source": "tools/build_manual_review_summary.py",
+      "source_sha256": "cb2b8cddff830b2080a099128b0d3a4fd57a8c4788cf147b80ef01cc956a23dc",
+      "sha256": "cb2b8cddff830b2080a099128b0d3a4fd57a8c4788cf147b80ef01cc956a23dc",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tools/build_student_manual_review_pack.py",
+      "source": "tools/build_student_manual_review_pack.py",
+      "source_sha256": "8688a712b78876b32bbf7491945c559ad412ee045619b0153f52690f821e3794",
+      "sha256": "8688a712b78876b32bbf7491945c559ad412ee045619b0153f52690f821e3794",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tools/check_codex_adapter.py",
+      "source": "tools/check_codex_adapter.py",
+      "source_sha256": "669e539d7b8633524cb10296a3bff4ec3f8742a483adb89edbdb067feef9773b",
+      "sha256": "669e539d7b8633524cb10296a3bff4ec3f8742a483adb89edbdb067feef9773b",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tools/check_codex_connectivity.py",
+      "source": "tools/check_codex_connectivity.py",
+      "source_sha256": "c97a396d7b3950363bf338eede504a5d4a2cc72d392be94ee8f407723319b0ba",
+      "sha256": "c97a396d7b3950363bf338eede504a5d4a2cc72d392be94ee8f407723319b0ba",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tools/check_codex_v2_fixture.py",
+      "source": "tools/check_codex_v2_fixture.py",
+      "source_sha256": "b20c9aad8e5da2839f5a3a24d609c98e2201aee4483f0589cd3fcb84292c6c30",
+      "sha256": "b20c9aad8e5da2839f5a3a24d609c98e2201aee4483f0589cd3fcb84292c6c30",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tools/check_combined_scoring_software.py",
+      "source": "tools/check_combined_scoring_software.py",
+      "source_sha256": "0c9216c8c24ec4637ce94e339d33a7a18d3bd9911650639a6b83c676c891378d",
+      "sha256": "0c9216c8c24ec4637ce94e339d33a7a18d3bd9911650639a6b83c676c891378d",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tools/check_continuation_software.py",
+      "source": "tools/check_continuation_software.py",
+      "source_sha256": "12a9787cfefd638d9694c75bea1f1b9aa1d116e80e9d9ff1882ffc3012524229",
+      "sha256": "12a9787cfefd638d9694c75bea1f1b9aa1d116e80e9d9ff1882ffc3012524229",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tools/check_delivery.py",
+      "kind": "updated delivery documentation/tool; original source unchanged",
+      "sha256": "ea8d075f5e8c1482672d125509af8ea14cfa4829b913a27291ad91a8fed0f3ef",
+      "previous_public_sha256": "4213cf575616ab0a0ebbe1afd90c0f1784117e0eaca8d60205f115c68273da8e"
+    },
+    {
+      "destination": "tools/check_final_software.py",
+      "source": "tools/check_final_software.py",
+      "source_sha256": "8b3daab37d66b35691e19afc86d88dd6f4ecd4930b6ca5d2f87517bc9fb0b7e4",
+      "sha256": "8b3daab37d66b35691e19afc86d88dd6f4ecd4930b6ca5d2f87517bc9fb0b7e4",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tools/combined_baseline_audit.py",
+      "source": "tools/combined_baseline_audit.py",
+      "source_sha256": "4436fd92ff3f5298041a2d4a22fa586ca7e41e9fdd77e8b8347d70ac8328cc4e",
+      "sha256": "4436fd92ff3f5298041a2d4a22fa586ca7e41e9fdd77e8b8347d70ac8328cc4e",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tools/diagnose_pilot_a2.py",
+      "source": "tools/diagnose_pilot_a2.py",
+      "source_sha256": "3428ac90667977934b5014d06fda8974f2ba41397ef9089c82b619262b6cb67d",
+      "sha256": "3428ac90667977934b5014d06fda8974f2ba41397ef9089c82b619262b6cb67d",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tools/export_workbook.mjs",
+      "source": "tools/export_workbook.mjs",
+      "source_sha256": "89f062fdb9df0857be1cc620f7f6e6de113a4a5210db2300a6b17912326860cf",
+      "sha256": "89f062fdb9df0857be1cc620f7f6e6de113a4a5210db2300a6b17912326860cf",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tools/final_continuation.py",
+      "source": "tools/final_continuation.py",
+      "source_sha256": "f12a85550e1396ca79a85a13286d174e28150dbb693714b56ad5109358a56a72",
+      "sha256": "f12a85550e1396ca79a85a13286d174e28150dbb693714b56ad5109358a56a72",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tools/final_experiment.py",
+      "source": "tools/final_experiment.py",
+      "source_sha256": "a5022b1583a4df2e5c5e04d37656b3b7df33a1286a5897c676c43e537d4eed3b",
+      "sha256": "a5022b1583a4df2e5c5e04d37656b3b7df33a1286a5897c676c43e537d4eed3b",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tools/finalize_diagnostic_delivery.py",
+      "source": "tools/finalize_diagnostic_delivery.py",
+      "source_sha256": "5535b2a491d8c53af1795e60454cf7731201567a38c4583e1d101128c118bda3",
+      "sha256": "5535b2a491d8c53af1795e60454cf7731201567a38c4583e1d101128c118bda3",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tools/finalize_diagnostic_v2.py",
+      "source": "tools/finalize_diagnostic_v2.py",
+      "source_sha256": "caecf10f1cc80c25de8180f9949a3bf7adda69c0a7e6791c1a9238970cff6847",
+      "sha256": "caecf10f1cc80c25de8180f9949a3bf7adda69c0a7e6791c1a9238970cff6847",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tools/make_figures.py",
+      "kind": "new delivery extension/documentation",
+      "sha256": "f8ec6af587787fb255c4230a9a284d9fe41c85cc916b7693c584c25688236969"
+    },
+    {
+      "destination": "tools/preflight_v2_saved_logs.py",
+      "source": "tools/preflight_v2_saved_logs.py",
+      "source_sha256": "ed8f486f4227ae9ff957c4d655e44910ea3aa17314d5fac04234ba014ca01375",
+      "sha256": "ed8f486f4227ae9ff957c4d655e44910ea3aa17314d5fac04234ba014ca01375",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tools/probe_final_recovery_account.py",
+      "source": "tools/probe_final_recovery_account.py",
+      "source_sha256": "b1127067b77f1a85ce39b800305fa998f93dd608a3ad358819239f9c700bd729",
+      "sha256": "b1127067b77f1a85ce39b800305fa998f93dd608a3ad358819239f9c700bd729",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tools/refresh_public_manifest.py",
+      "kind": "updated delivery documentation/tool; original source unchanged",
+      "sha256": "1521c9d6342fe4b98b355681e07cf729941b8e5ac8cc53f7b8152639e16faf2d",
+      "previous_public_sha256": "30377db16e30489a8c06fc5608ba6d0f4b124c2c9ed58d97be2c2b13edaa3784"
+    },
+    {
+      "destination": "tools/render_reflection.py",
+      "kind": "updated delivery documentation/tool; original source unchanged",
+      "sha256": "83cc1652d44169f98453c2675f4acaa1ac58bfd5c40d0c4a9486d665d9e55be4",
+      "previous_public_sha256": "4ae569e27cf0599c2078d277f5a25f3fad3a5e3518bece98ad00fb4d557f6e23"
+    },
+    {
+      "destination": "tools/report_final_continuation.py",
+      "source": "tools/report_final_continuation.py",
+      "source_sha256": "5b8f06a19e81e61bf4ba323f40e3d165990252204c758dd78365207a53cb9730",
+      "sha256": "5b8f06a19e81e61bf4ba323f40e3d165990252204c758dd78365207a53cb9730",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tools/report_final_execution_status.py",
+      "source": "tools/report_final_execution_status.py",
+      "source_sha256": "51461c63ea126a956b3fbdc4ac5dd53a791edfca2ea75d144d878596dd509823",
+      "sha256": "51461c63ea126a956b3fbdc4ac5dd53a791edfca2ea75d144d878596dd509823",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tools/run_codex_case.py",
+      "source": "tools/run_codex_case.py",
+      "source_sha256": "cf39d6f11fe027de625868333e32a2f05f52a9c46c296553cf52b5ff98a4a3da",
+      "sha256": "cf39d6f11fe027de625868333e32a2f05f52a9c46c296553cf52b5ff98a4a3da",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tools/run_codex_diagnostic_pilot.py",
+      "source": "tools/run_codex_diagnostic_pilot.py",
+      "source_sha256": "1171473ddf07bf9bcdccb5304e67360b30a31ddcb054a0d78e2e5008e1124ec4",
+      "sha256": "1171473ddf07bf9bcdccb5304e67360b30a31ddcb054a0d78e2e5008e1124ec4",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tools/run_codex_diagnostic_v2.py",
+      "source": "tools/run_codex_diagnostic_v2.py",
+      "source_sha256": "e50fbc64d6b7ffd346fc2248fc41fa3ce560ea58f43eeddcd5487ff4fd44df36",
+      "sha256": "e50fbc64d6b7ffd346fc2248fc41fa3ce560ea58f43eeddcd5487ff4fd44df36",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tools/score_codex_diagnostic_pilot.py",
+      "source": "tools/score_codex_diagnostic_pilot.py",
+      "source_sha256": "e3130317dbd71904ddf68e8801702ef313eaf39fd965a6ffef2a8ebce3002e5d",
+      "sha256": "e3130317dbd71904ddf68e8801702ef313eaf39fd965a6ffef2a8ebce3002e5d",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tools/score_codex_diagnostic_v2.py",
+      "source": "tools/score_codex_diagnostic_v2.py",
+      "source_sha256": "3ff609776a618ddae3eb152fc79923e3c3b090f0a41e8e02fc70955709923ac3",
+      "sha256": "3ff609776a618ddae3eb152fc79923e3c3b090f0a41e8e02fc70955709923ac3",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tools/score_combined_final.py",
+      "source": "tools/score_combined_final.py",
+      "source_sha256": "46de5337d166923fe57bc7b2648ddb4d007e53b1b951556db9c14bb5f816d6ec",
+      "sha256": "46de5337d166923fe57bc7b2648ddb4d007e53b1b951556db9c14bb5f816d6ec",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tools/score_final_experiment.py",
+      "source": "tools/score_final_experiment.py",
+      "source_sha256": "1d8622864f96efa9effd033ed45de5e64b9db26171bdc9812514b8ca879f8d46",
+      "sha256": "1d8622864f96efa9effd033ed45de5e64b9db26171bdc9812514b8ca879f8d46",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tools/summarize_v2_preflight.py",
+      "source": "tools/summarize_v2_preflight.py",
+      "source_sha256": "23409e7a15f2b5a74ff0bd0b466b345d25c23b8e72ac5867087afd5a193b93ad",
+      "sha256": "23409e7a15f2b5a74ff0bd0b466b345d25c23b8e72ac5867087afd5a193b93ad",
+      "kind": "byte-identical copy",
+      "transformation": null
+    },
+    {
+      "destination": "tools/sync_public_evidence.py",
+      "kind": "new delivery extension/documentation",
+      "sha256": "09176c4b59d70a1a07ca38c966cb7adb75e7e5870ba17ceadce7b4b118b363ab"
+    },
+    {
+      "destination": "tools/verify_final_preparation.py",
+      "source": "tools/verify_final_preparation.py",
+      "source_sha256": "300c55f7e814a9d01cf291f186ef3067e97e347f5750b532ec46e9ab9768691c",
+      "sha256": "300c55f7e814a9d01cf291f186ef3067e97e347f5750b532ec46e9ab9768691c",
+      "kind": "byte-identical copy",
+      "transformation": null
+    }
+  ]
+}

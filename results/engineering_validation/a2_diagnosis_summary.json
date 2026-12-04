@@ -1,0 +1,54 @@
+[
+  {
+    "case_number": 1,
+    "schema_pass": true,
+    "case_bundle_review_references_pass": true,
+    "spans": 6,
+    "matching_spans": 5,
+    "all_contract_checks_pass": false,
+    "output_tokens_including_reasoning": 1642,
+    "reasoning_tokens_subset": 703,
+    "threshold": 1200,
+    "excess": 442,
+    "semantic_correctness_assessed": false
+  },
+  {
+    "case_number": 2,
+    "schema_pass": true,
+    "case_bundle_review_references_pass": true,
+    "spans": 6,
+    "matching_spans": 0,
+    "all_contract_checks_pass": false,
+    "output_tokens_including_reasoning": 1694,
+    "reasoning_tokens_subset": 834,
+    "threshold": 1200,
+    "excess": 494,
+    "semantic_correctness_assessed": false
+  },
+  {
+    "case_number": 3,
+    "schema_pass": true,
+    "case_bundle_review_references_pass": true,
+    "spans": 2,
+    "matching_spans": 2,
+    "all_contract_checks_pass": true,
+    "output_tokens_including_reasoning": 1303,
+    "reasoning_tokens_subset": 511,
+    "threshold": 1200,
+    "excess": 103,
+    "semantic_correctness_assessed": false
+  },
+  {
+    "case_number": 4,
+    "schema_pass": true,
+    "case_bundle_review_references_pass": true,
+    "spans": 4,
+    "matching_spans": 1,
+    "all_contract_checks_pass": false,
+    "output_tokens_including_reasoning": 1230,
+    "reasoning_tokens_subset": 406,
+    "threshold": 1200,
+    "excess": 30,
+    "semantic_correctness_assessed": false
+  }
+]

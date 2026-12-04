@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "tests_run": 20,
+  "failures": 0,
+  "errors": 0,
+  "external_model_calls": 0,
+  "receipt_source": "results/codex-diagnostic-six-v2-control/software_checks.json",
+  "receipt_source_sha256": "33b98f225f2e3e9c1b4809655138c871491f59a00a692e193c350505e8b957f7",
+  "scope": "Projection of an existing software-check receipt; tests not rerun during packaging"
+}

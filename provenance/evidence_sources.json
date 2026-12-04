@@ -1,0 +1,50 @@
+{
+  "generator": "tools/sync_public_evidence.py",
+  "generator_sha256": "09176c4b59d70a1a07ca38c966cb7adb75e7e5870ba17ceadce7b4b118b363ab",
+  "inference": false,
+  "original_metrics_recomputed": false,
+  "files": [
+    {
+      "destination": "results/data_preparation/preparation_summary.json",
+      "source": "artifacts/prepared-v1/manifest.json",
+      "source_sha256": "333a89e3645a3d547f18d6cfcb6098588a0ce8a4d5df7eecade3efe74f02601a",
+      "sha256": "b477dd306b40d26912ba24a143a4324672ec0c6c133d457d2ce867e7064336e2",
+      "transformation": "Selected aggregate fields only"
+    },
+    {
+      "destination": "results/data_preparation/validation_coverage.json",
+      "source": "results/validation-coverage-v1/counts.json",
+      "source_sha256": "59cdd6d75a88db27b2dfa11200a6cba8457f9cc4e131bb0bd98b84568cb722e6",
+      "sha256": "61c9feb08f5572bd57700bb8e6138d628a414c019913afb38a39742a8f2117b5",
+      "transformation": "Selected aggregate fields only"
+    },
+    {
+      "destination": "results/engineering_validation/a2_diagnosis_summary.json",
+      "source": "results/codex-diagnostic-diagnosis-v1/rejected_a2_diagnosis.json",
+      "source_sha256": "636fc0f4192b9ad17e2978ea9ecdebd50ef2509649d6a6b9118fda512f1726d6",
+      "sha256": "d3304c1ff4a50a12cf309f55b24756cf26bdb86b5191efd76e5739b46a078f15",
+      "transformation": "Only numeric/boolean diagnosis fields; no review strings, context IDs or role outputs"
+    },
+    {
+      "destination": "src/01_audit_data.py",
+      "source": "initial-project/01_audit_data.py",
+      "source_sha256": "43fcca761c3cc14ba1ce59598d0189c69c6e289a192e97103a13d2ea09eea3ae",
+      "sha256": "43fcca761c3cc14ba1ce59598d0189c69c6e289a192e97103a13d2ea09eea3ae",
+      "transformation": "Byte-identical copy"
+    },
+    {
+      "destination": "src/02_verify_audit.py",
+      "source": "initial-project/02_verify_audit.py",
+      "source_sha256": "e8c66752681ee6d22adebc45cde018ff69fc7cced7e84987ef48cdb95f5ace13",
+      "sha256": "e8c66752681ee6d22adebc45cde018ff69fc7cced7e84987ef48cdb95f5ace13",
+      "transformation": "Byte-identical copy"
+    },
+    {
+      "destination": "results/data_preparation/initial_audit.json",
+      "source": "initial-project/01_audit_summary.json",
+      "source_sha256": "dbeebc81d3be9ade948b3770abb1aca5c3fa444cf68a4b604913d5cca4e99dae",
+      "sha256": "303b2de1bff524e9f928403244c82ab79c461fad11dd31552e577b3f4d4fb80f",
+      "transformation": "Selected aggregate fields only"
+    }
+  ]
+}

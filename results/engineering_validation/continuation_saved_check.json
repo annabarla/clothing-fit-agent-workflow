@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "tests_run": 35,
+  "failures": 0,
+  "errors": 0,
+  "external_model_calls": 0,
+  "gold_read": false,
+  "synthetic_only": true,
+  "receipt_source": "results/final-continuation-preparation-v1/software_checks.json",
+  "receipt_source_sha256": "ad847b9456cb8a3e56ce6658847c8b15fabd37bee92215adabd4d69ebdf6329a",
+  "scope": "Projection of an existing software-check receipt; tests not rerun during packaging"
+}

@@ -1,0 +1,9 @@
+metric,value
+scheduled,150
+correct,34
+full_sample_accuracy,0.22666666666666666
+full_sample_macro_f1,0.27524484971293484
+coverage,0.30666666666666664
+abstention_rate,0.6866666666666666
+runtime_failure_rate,0.006666666666666667
+answered_case_accuracy,0.7391304347826086

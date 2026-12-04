@@ -1,0 +1,22 @@
+{
+  "status": "approved",
+  "approved_by": "student",
+  "date": "2026-12-03",
+  "approval_statement": "Va bene, approvo questa versione. Inseriscila nella cartella di consegna al posto della bozza e aggiorna il README e i documenti collegati, senza pubblicare ancora su GitHub.",
+  "scope": "Exact reflection preview v5; not blanket approval of all repository contents or professor approval",
+  "source_preview": "reflection-20261203-v5",
+  "files_sha256": {
+    "reflection.md": "a400b99ad7c3536a781c1cfbde2932f9be9bbb46706b8e4ea07018e5da2675c7",
+    "reflection.pdf": "5b8c35f3d2dac3fa528c8b74c91054181ba8f7b26bbff73a55ee9f21d60ee134"
+  },
+  "title": "Reflection",
+  "footer": "Anna Barla — 3245261",
+  "pdf_pages": 1,
+  "body_font_points": 11,
+  "line_spacing_points": 14.5,
+  "ai_assistance_disclosed_in": [
+    "README.md",
+    "docs/ai_assistance.md"
+  ],
+  "github_publication_authorized": false
+}

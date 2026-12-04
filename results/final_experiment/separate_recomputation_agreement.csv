@@ -1,0 +1,9 @@
+scope,method,denominator,match
+answered_46,A3,46,True
+full_150,A3,150,True
+answered_46,training_majority,46,True
+full_150,training_majority,150,True
+answered_46,eligible_item_size_majority,46,True
+full_150,eligible_item_size_majority,150,True
+answered_46,similarity_only_weighted_vote,46,True
+full_150,similarity_only_weighted_vote,150,True

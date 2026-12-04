@@ -1,0 +1,66 @@
+[
+  {
+    "card_id": "card_01",
+    "case_ref": "case_caafa0e10f4dcebade8a0ee7",
+    "saved_A3_status": "abstained",
+    "saved_A3_prediction": null,
+    "recorded_self_reported_fit": "fit",
+    "machine_scored_outcome": "abstention_no_class_prediction_counted_as_miss_in_full_sample"
+  },
+  {
+    "card_id": "card_02",
+    "case_ref": "case_4efa19fb0e523dd8b461dd9e",
+    "saved_A3_status": "answered",
+    "saved_A3_prediction": "fit",
+    "recorded_self_reported_fit": "small",
+    "machine_scored_outcome": "wrong_class_prediction"
+  },
+  {
+    "card_id": "card_03",
+    "case_ref": "case_44f1fdb2d9d8b446fa19b84d",
+    "saved_A3_status": "abstained",
+    "saved_A3_prediction": null,
+    "recorded_self_reported_fit": "small",
+    "machine_scored_outcome": "abstention_no_class_prediction_counted_as_miss_in_full_sample"
+  },
+  {
+    "card_id": "card_04",
+    "case_ref": "case_c5d2ad17a5ca329384bef002",
+    "saved_A3_status": "answered",
+    "saved_A3_prediction": "fit",
+    "recorded_self_reported_fit": "large",
+    "machine_scored_outcome": "wrong_class_prediction"
+  },
+  {
+    "card_id": "card_05",
+    "case_ref": "case_b45f7e47e1eb0494496b3a23",
+    "saved_A3_status": "answered",
+    "saved_A3_prediction": "fit",
+    "recorded_self_reported_fit": "fit",
+    "machine_scored_outcome": "correct_class_prediction"
+  },
+  {
+    "card_id": "card_06",
+    "case_ref": "case_174c1666b36b8ab1721fe068",
+    "saved_A3_status": "answered",
+    "saved_A3_prediction": "fit",
+    "recorded_self_reported_fit": "small",
+    "machine_scored_outcome": "wrong_class_prediction"
+  },
+  {
+    "card_id": "card_07",
+    "case_ref": "case_b760fa395af52dd69e0844b3",
+    "saved_A3_status": "answered",
+    "saved_A3_prediction": "small",
+    "recorded_self_reported_fit": "small",
+    "machine_scored_outcome": "correct_class_prediction"
+  },
+  {
+    "card_id": "card_08",
+    "case_ref": "case_5215666c7ce8c8ff7dc16d66",
+    "saved_A3_status": "answered",
+    "saved_A3_prediction": "small",
+    "recorded_self_reported_fit": "fit",
+    "machine_scored_outcome": "wrong_class_prediction"
+  }
+]

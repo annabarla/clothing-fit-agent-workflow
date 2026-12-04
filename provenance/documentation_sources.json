@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-01",
+  "purpose": "Documentary integration only; no new model call or scoring",
+  "files": [
+    {
+      "destination": "docs/history/initial_plan.md",
+      "source_alias": "initial-project/plan.md",
+      "source_sha256": "266be68492de3bb093a2249fd8ade5fa33434c1f00d8b9b4f00457851b4e73b9",
+      "sha256": "266be68492de3bb093a2249fd8ade5fa33434c1f00d8b9b4f00457851b4e73b9",
+      "transformation": "None; byte-identical historical copy",
+      "status": "Historical state; not evidence that pending activities were completed"
+    },
+    {
+      "destination": "docs/history/implementation_plan_addenda.md",
+      "source_alias": "working-project/plan.md",
+      "source_sha256": "9b1a05a61fa24fca989344b6c05d1fc937c7691514b584feab7a144e0d88d967",
+      "sha256": "9b1a05a61fa24fca989344b6c05d1fc937c7691514b584feab7a144e0d88d967",
+      "transformation": "None; byte-identical historical copy",
+      "status": "Historical state; not evidence that pending activities were completed"
+    },
+    {
+      "destination": "docs/history/initial_mistakes.md",
+      "source_alias": "initial-project/mistakes.md",
+      "source_sha256": "4c5f6126bae9a78c6bd57ac5264e54dd183887636c42d02f04f256ab46c7b028",
+      "sha256": "4c5f6126bae9a78c6bd57ac5264e54dd183887636c42d02f04f256ab46c7b028",
+      "transformation": "None; byte-identical historical copy",
+      "status": "Historical state; not evidence that pending activities were completed"
+    },
+    {
+      "destination": "docs/history/implementation_mistakes.md",
+      "source_alias": "working-project/mistakes.md",
+      "source_sha256": "4106b6f3f53e5bd5de6d8aa3b64f5bc94a85ce19c9efd00dc42d7a5b5077b467",
+      "sha256": "4106b6f3f53e5bd5de6d8aa3b64f5bc94a85ce19c9efd00dc42d7a5b5077b467",
+      "transformation": "None; byte-identical historical copy",
+      "status": "Historical state; not evidence that pending activities were completed"
+    },
+    {
+      "destination": "docs/history/original_data_dictionary.md",
+      "source_alias": "initial-project/data/README.md",
+      "source_sha256": "353ee1ae2968872c714c7bf0fad5e9e3f46291c685e166a081d3608be7424d99",
+      "sha256": "353ee1ae2968872c714c7bf0fad5e9e3f46291c685e166a081d3608be7424d99",
+      "transformation": "None; byte-identical historical copy",
+      "status": "Historical state; not evidence that pending activities were completed"
+    },
+    {
+      "destination": "results/data_preparation/column_audit.csv",
+      "source_alias": "initial-project/results/01_column_audit.csv",
+      "source_sha256": "80da1cdbdd435672621c582f5b1a3b4dd8d32d848008f3db09d7392d473d7984",
+      "sha256": "80da1cdbdd435672621c582f5b1a3b4dd8d32d848008f3db09d7392d473d7984",
+      "transformation": "None; byte-identical historical copy",
+      "status": "Historical state; not evidence that pending activities were completed"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-02",
+  "task": "Integrate student-supplied reflection into one page",
+  "student_text_source": "Personal reflection supplied in the conversation on 2 December 2026",
+  "edited_files": [
+    "reports/reflection.md",
+    "reports/reflection.pdf",
+    "docs/ai_assistance.md"
+  ],
+  "pdf_pages": 1,
+  "pdf_preview_visually_checked": true,
+  "font_size_reduced": false,
+  "markdown_words_including_headings_and_sources": 499,
+  "preserved_existing_files": 11010,
+  "experimental_outputs_and_student_case_fields_unchanged": true,
+  "scope_handling": {
+    "review_count": "150 evaluated cases; eight staged manual reviews documented. Additional manual review of all 150 not asserted pending clarification.",
+    "garment_comparison": "Same-item/same-size protocol retained; broad-group concerns expressed as future relevance/coverage tradeoffs, not an established cross-garment error."
+  },
+  "clarifications_requested": true,
+  "final_wording_status": "AI-assisted draft pending student review",
+  "model_calls": 0,
+  "metrics_recomputed": false
+}
