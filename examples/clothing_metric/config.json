@@ -1,0 +1,63 @@
+{
+  "version": "portable-fit-0.2",
+  "synthetic": true,
+  "domain_description": "Synthetic clothing selected-size fit",
+  "format": "jsonl",
+  "category_values": [
+    "clothing"
+  ],
+  "columns": {
+    "user": "customer",
+    "item": "product",
+    "size": "chosen_code",
+    "date": "posted_on",
+    "label": "recorded_fit",
+    "category": "kind",
+    "review": "comment",
+    "summary": "headline"
+  },
+  "labels": {
+    "small": "small",
+    "fit": "fit",
+    "large": "large"
+  },
+  "features": {
+    "height": {
+      "column": "stature_cm",
+      "kind": "numeric",
+      "unit": "cm",
+      "canonical_unit": "cm",
+      "weight": 1,
+      "required_for_similarity": true
+    },
+    "weight": {
+      "column": "mass_kg",
+      "kind": "numeric",
+      "unit": "kg",
+      "canonical_unit": "kg",
+      "weight": 1,
+      "required_for_similarity": true
+    },
+    "shape": {
+      "column": "shape",
+      "kind": "categorical",
+      "weight": 1,
+      "allowed_values": [
+        "athletic",
+        "hourglass",
+        "pear"
+      ]
+    }
+  },
+  "split": {
+    "train_cumulative_fraction": 0.5,
+    "validation_cumulative_fraction": 0.75
+  },
+  "retrieval": {
+    "k": 8,
+    "minimum_neighbours": 3,
+    "minimum_text_signals": 2,
+    "max_reviews": 8,
+    "max_characters": 1000
+  }
+}
