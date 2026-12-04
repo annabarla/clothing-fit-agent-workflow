@@ -1,0 +1,128 @@
+{
+  "config_version": "B-1.0-local-setup-template",
+  "architecture": "B_parallel_evidence",
+  "role_prompts": {
+    "A1": "B_codex_handoff/prompts/01_similarity_agent.md",
+    "A2": "B_codex_handoff/prompts/02_review_evidence_agent.md",
+    "A3": "B_codex_handoff/prompts/03_fit_decision_agent.md"
+  },
+  "data": {
+    "source": "data/raw/renttherunway_final_data.json",
+    "format": "jsonl",
+    "field_map": {
+      "target": "fit",
+      "user": "user_id",
+      "item": "item_id",
+      "size": "size",
+      "height": "height",
+      "weight": "weight",
+      "body_type": "body type",
+      "bust": "bust size",
+      "age": "age",
+      "category": "category",
+      "occasion": "rented for",
+      "review": "review_text",
+      "heading": "review_summary",
+      "rating": "rating",
+      "date": "review_date"
+    },
+    "labels": [
+      "small",
+      "fit",
+      "large"
+    ],
+    "category_values": [
+      "dress"
+    ],
+    "deduplicate_exact_records": true,
+    "size_policy": "exact_code_only_no_retail_conversion"
+  },
+  "split": {
+    "strategy": "chronological_windows_excluding_previously_seen_users",
+    "train_cumulative_fraction": 0.7,
+    "validation_cumulative_fraction": 0.85,
+    "exclude_users_seen_in_earlier_windows": true,
+    "reference_pool": "training_only",
+    "require_reference_date_strictly_before_target": true,
+    "seed": 20261125
+  },
+  "similarity": {
+    "features": [
+      "height_cm",
+      "weight_kg",
+      "body_type"
+    ],
+    "feature_weights": {
+      "height_cm": 1.0,
+      "weight_kg": 1.0,
+      "body_type": 1.0
+    },
+    "numeric_scale": "training_IQR",
+    "require_both_height_and_weight_for_comparison": true,
+    "optional_body_type_mismatch_cost": 1.0,
+    "missing_features": "exclude_from_distance_denominator_not_zero_fill",
+    "distance": "weighted_mean_of_absolute_scaled_numeric_differences_and_nominal_mismatch",
+    "neighbour_weight": "1 / (1 + distance)",
+    "k": 8,
+    "minimum_neighbours_for_usable_branch": 3,
+    "tie_breaker": "stable_opaque_review_reference"
+  },
+  "text_branch": {
+    "selection": "same_item_same_size_most_recent_eligible_with_stable_tie_breaker",
+    "max_reviews": 8,
+    "minimum_reviews_with_explicit_applicable_signals": 2,
+    "max_characters_per_review": 2000,
+    "max_characters_per_heading": 300,
+    "historical_fit_labels_visible": false,
+    "historical_ratings_visible": false,
+    "hosted_text_release_authorized": false
+  },
+  "runtime": {
+    "backend": "local_openai_compatible",
+    "model_id": null,
+    "endpoint_env": "FIT_MODEL_ENDPOINT",
+    "api_key_env": "FIT_MODEL_API_KEY",
+    "temperature": 0,
+    "max_output_tokens_per_call": 1200,
+    "max_input_tokens_per_call": 8000,
+    "max_model_calls_total": 1000,
+    "max_total_tokens": 1000000,
+    "max_schema_retries_per_role": 1,
+    "network_retries": 0,
+    "autorun_when_backend_and_data_policy_configured": true,
+    "tokenizer_encoding": null
+  },
+  "evaluation": {
+    "target_agent": "A3",
+    "pilot_validation_cases": 6,
+    "final_test_max_cases": 150,
+    "sample_without_replacement": true,
+    "sampling": "uniform_random_test_rows_without_using_labels",
+    "seed": 20261125,
+    "baselines": [
+      "training_majority",
+      "eligible_item_size_majority",
+      "similarity_only_weighted_vote"
+    ],
+    "label_tie_breaker": [
+      "small",
+      "fit",
+      "large"
+    ],
+    "minimum_item_size_records_before_global_fallback": 3,
+    "headline_metrics": [
+      "full_sample_accuracy",
+      "full_sample_macro_f1",
+      "coverage"
+    ],
+    "secondary_metrics": [
+      "per_class_precision_recall_f1",
+      "answered_case_accuracy",
+      "abstention_rate",
+      "runtime_failure_rate"
+    ],
+    "optional_creative_tests_enabled": false,
+    "test_labels_available_to_runtime_agents": false,
+    "test_driven_prompt_tuning": false
+  }
+}

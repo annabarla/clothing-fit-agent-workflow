@@ -1,0 +1,88 @@
+{
+  "package": "Architecture B: Codex handoff and three runtime prompts",
+  "created_for": "2026-11-25",
+  "coding_model_identifier": "gpt-6.1-sol",
+  "python": "3.12.14",
+  "graphviz": "dot - graphviz version 2.42.4 (0)",
+  "implementation_status": "Design and prompts delivered; runtime pipeline not built or executed in this task.",
+  "validation_performed": [
+    "Required package files present",
+    "JSON configuration and prompt examples parsed",
+    "Role prompt paths resolve",
+    "Diagram rendered and visually inspected"
+  ],
+  "runtime_model_calls": 0,
+  "A3_verification_experiments_run": 0,
+  "files": [
+    {
+      "path": "START_HERE_IT.md",
+      "bytes": 3434,
+      "sha256": "4f5af3af1402430a1c5256004e43038f8eadb0db60b1cf15551aeb53aba0d558"
+    },
+    {
+      "path": "architecture_B.dot",
+      "bytes": 1935,
+      "sha256": "d0a9c83e9d92742696c16a0b47a222e4f1ef98a0aac6533701f041cf2019fbe1"
+    },
+    {
+      "path": "architecture_B.md",
+      "bytes": 6391,
+      "sha256": "9302e4d588ca0bc603431bd1a828531c790662b04c18c780ac10e54e77190f14"
+    },
+    {
+      "path": "architecture_B.png",
+      "bytes": 99097,
+      "sha256": "4e97317dac363c476fbd3b22295123bcac665d0c36cd77d5916db8b292da391b"
+    },
+    {
+      "path": "architecture_B.svg",
+      "bytes": 11090,
+      "sha256": "173cd226ee26aa0d3645a8d17f3dbfac755c068e164f85dc707cfe1c45f73bc9"
+    },
+    {
+      "path": "config/project_B.json",
+      "bytes": 3559,
+      "sha256": "80aa565fce00fc081fd3a33fd2ca9285e29b5f608ffccc8fd429435d84a7ec79"
+    },
+    {
+      "path": "prompts/00_codex_handoff.md",
+      "bytes": 16111,
+      "sha256": "a6a57417339a9bc82f8a2350c5a1223b9f9783b645f049357baf7e3e3d739653"
+    },
+    {
+      "path": "prompts/01_similarity_agent.md",
+      "bytes": 3804,
+      "sha256": "7757819d71f02ecdcafef61e60de9c55d87a104a4abb2e6d371d00906d401d4b"
+    },
+    {
+      "path": "prompts/02_review_evidence_agent.md",
+      "bytes": 4791,
+      "sha256": "cda8e9c07cf2966fde0fbcc3418af77f945e1786394849b7aac0dedec25c6336"
+    },
+    {
+      "path": "prompts/03_fit_decision_agent.md",
+      "bytes": 4467,
+      "sha256": "9ebe2fa7dba87eedfc7b566c10b7bdcc1cb368267be0e171b7e5876e624c8848"
+    },
+    {
+      "path": "templates/analysis_outline.md",
+      "bytes": 1723,
+      "sha256": "5b274f8e3c2f1ab032d1e5f818dde0740bf0fa88c320d3e72299b81ad9a1d4fa"
+    },
+    {
+      "path": "templates/reflection_guide.md",
+      "bytes": 2169,
+      "sha256": "d68bab9d0313616adef2ac50169f9fc44d1c77ac82104d13caccedfda035af02"
+    },
+    {
+      "path": "templates/verification_record.md",
+      "bytes": 1086,
+      "sha256": "117415d8dcf9e9988e3e01bc6c55ea6ed07fbd0dc3a3608a9534a8cdd04ea8e2"
+    },
+    {
+      "path": "verification_plan_A3.md",
+      "bytes": 4152,
+      "sha256": "772a0189713e7b560d658214da72e15cb09c974e9d12b3db57a8b179dc3ed9bc"
+    }
+  ]
+}

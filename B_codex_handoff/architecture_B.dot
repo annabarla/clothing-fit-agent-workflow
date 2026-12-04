@@ -1,0 +1,28 @@
+digraph FitArchitectureB {
+  graph [rankdir=TB, bgcolor="white", fontname="DejaVu Sans", pad="0.3", nodesep="0.45", ranksep="0.45", labelloc="t", label="Architecture B: parallel evidence branches", fontsize=21];
+  node [shape=box, style="rounded,filled", fillcolor="#F1F5F9", color="#64748B", fontname="DejaVu Sans", fontsize=12, margin="0.17,0.12"];
+  edge [color="#475569", arrowsize=0.7, fontname="DejaVu Sans", fontsize=10];
+  request [label="Target request\nProfile + garment + selected size"];
+  history [label="Eligible historical evidence\nTraining records only", fillcolor="#ECFDF5", color="#059669"];
+  a1 [label="A1 Similarity Agent\nComparable renters + structured fit evidence", fillcolor="#DBEAFE", color="#2563EB", penwidth=1.5];
+  a2 [label="A2 Review Evidence Agent\nSource-linked signals from historical text", fillcolor="#DBEAFE", color="#2563EB", penwidth=1.5];
+  a3 [label="A3 Fit Decision Agent\nCombine evidence: small / fit / large\nor abstain", fillcolor="#DBEAFE", color="#2563EB", penwidth=1.5];
+  predictions [label="Saved A3 outputs\nPredictions, references and limitations"];
+  gold [label="Protected test answers\nRecorded fit labels", fillcolor="#FEF2F2", color="#DC2626", style="rounded,filled,dashed"];
+  verifier [label="Python verifier\nDeterministic code, not a fourth agent", fillcolor="#F3E8FF", color="#9333EA", penwidth=1.5];
+  results [label="Results and verification record\nMetrics + baselines + confusion matrix\nCoverage + error log"];
+  { rank=same; request; history; }
+  { rank=same; a1; a2; }
+  { rank=same; predictions; gold; }
+  request -> a1;
+  request -> a2;
+  request -> a3 [style=dashed, label="Target context", constraint=false];
+  history -> a1;
+  history -> a2;
+  a1 -> a3 [label="Branch 1"];
+  a2 -> a3 [label="Branch 2"];
+  a3 -> predictions;
+  predictions -> verifier;
+  gold -> verifier [color="#DC2626", label="Only after predictions are saved"];
+  verifier -> results;
+}

@@ -1,0 +1,180 @@
+{
+  "config_version": "B-2.0-final-resumable-1",
+  "architecture": "B_parallel_evidence",
+  "role_prompts": {
+    "A1": "B_codex_handoff/prompts/01_similarity_agent.md",
+    "A2": "prompts/v2/A2.md",
+    "A3": "B_codex_handoff/prompts/03_fit_decision_agent.md"
+  },
+  "data": {
+    "source": "data/raw/renttherunway_final_data.json",
+    "format": "jsonl",
+    "field_map": {
+      "target": "fit",
+      "user": "user_id",
+      "item": "item_id",
+      "size": "size",
+      "height": "height",
+      "weight": "weight",
+      "body_type": "body type",
+      "bust": "bust size",
+      "age": "age",
+      "category": "category",
+      "occasion": "rented for",
+      "review": "review_text",
+      "heading": "review_summary",
+      "rating": "rating",
+      "date": "review_date"
+    },
+    "labels": [
+      "small",
+      "fit",
+      "large"
+    ],
+    "category_values": [
+      "dress"
+    ],
+    "deduplicate_exact_records": true,
+    "size_policy": "exact_code_only_no_retail_conversion"
+  },
+  "split": {
+    "strategy": "chronological_windows_excluding_previously_seen_users",
+    "train_cumulative_fraction": 0.7,
+    "validation_cumulative_fraction": 0.85,
+    "exclude_users_seen_in_earlier_windows": true,
+    "reference_pool": "training_only",
+    "require_reference_date_strictly_before_target": true,
+    "seed": 20261125
+  },
+  "similarity": {
+    "features": [
+      "height_cm",
+      "weight_kg",
+      "body_type"
+    ],
+    "feature_weights": {
+      "height_cm": 1.0,
+      "weight_kg": 1.0,
+      "body_type": 1.0
+    },
+    "numeric_scale": "training_IQR",
+    "require_both_height_and_weight_for_comparison": true,
+    "optional_body_type_mismatch_cost": 1.0,
+    "missing_features": "exclude_from_distance_denominator_not_zero_fill",
+    "distance": "weighted_mean_of_absolute_scaled_numeric_differences_and_nominal_mismatch",
+    "neighbour_weight": "1 / (1 + distance)",
+    "k": 8,
+    "minimum_neighbours_for_usable_branch": 3,
+    "tie_breaker": "stable_opaque_review_reference"
+  },
+  "text_branch": {
+    "selection": "same_item_same_size_most_recent_eligible_with_stable_tie_breaker",
+    "max_reviews": 8,
+    "minimum_reviews_with_explicit_applicable_signals": 2,
+    "max_characters_per_review": 2000,
+    "max_characters_per_heading": 300,
+    "historical_fit_labels_visible": false,
+    "historical_ratings_visible": false,
+    "hosted_text_release_authorized": true,
+    "hosted_data_policy_reference": "docs/final_150_protocol.md"
+  },
+  "runtime": {
+    "backend": "codex_cli_chatgpt",
+    "model_id": "gpt-6.1-sol",
+    "max_output_tokens_per_call": 1200,
+    "max_input_tokens_per_call": 8000,
+    "max_model_calls_total": 1200,
+    "max_total_tokens": 3000000,
+    "max_schema_retries_per_role": 1,
+    "network_retries": 0,
+    "autorun_when_backend_and_data_policy_configured": false,
+    "max_payload_characters": 60000
+  },
+  "evaluation": {
+    "target_agent": "A3",
+    "pilot_validation_cases": 6,
+    "final_test_max_cases": 150,
+    "sample_without_replacement": true,
+    "sampling": "uniform_random_test_rows_without_using_labels",
+    "seed": 20261125,
+    "baselines": [
+      "training_majority",
+      "eligible_item_size_majority",
+      "similarity_only_weighted_vote"
+    ],
+    "label_tie_breaker": [
+      "small",
+      "fit",
+      "large"
+    ],
+    "minimum_item_size_records_before_global_fallback": 3,
+    "headline_metrics": [
+      "full_sample_accuracy",
+      "full_sample_macro_f1",
+      "coverage"
+    ],
+    "secondary_metrics": [
+      "per_class_precision_recall_f1",
+      "answered_case_accuracy",
+      "abstention_rate",
+      "runtime_failure_rate"
+    ],
+    "optional_creative_tests_enabled": false,
+    "test_labels_available_to_runtime_agents": false,
+    "test_driven_prompt_tuning": false
+  },
+  "native_codex": {
+    "adapter_version": "B-native-A2-v2",
+    "authorization_file": "docs/final_experiment_preparation_authorization.json",
+    "authorization_sha256": "45c1eee098e904c0d3bba4e6f619c35e594966922c910303673bab3de4e87fef",
+    "maximum_real_cases": 150,
+    "maximum_role_turns": 900,
+    "allow_final_test": true,
+    "reasoning_effort": "low",
+    "text_release_policy": "controlled-fit-vocabulary-v1",
+    "native_limits": "Hard case/tool/role-turn/payload/time controls; server token/request counters are observed after responses, not guaranteed pre-request caps",
+    "consumption_ledger": "execution_authorization.json (inside frozen experiment)",
+    "model_selection_note": "The normal CLI successfully completed the synthetic header probe using gpt-6.1-sol (results/codex-native-model-header-v1/result.json). Catalog-advertised gpt-6.2-sol and gpt-5.5 were rejected; no silent fallback. The role adapter must still pass the full synthetic run with this explicit model before real data release.",
+    "synthetic_model_proof": "results/codex-synthetic-model-v3/completion.json",
+    "local_fixture_proof": "results/codex-adapter-local-fixture-v6/fixture_result.json",
+    "per_case_role_turn_limit": 6,
+    "pilot_kind": "final_test_150_preparation_only",
+    "diagnostic_strata": {
+      "both": 4,
+      "A2_retrieval_only": 2
+    },
+    "selection_seed": 20261125,
+    "final_execution_requires_operator_authorization": true
+  },
+  "a2_revision": {
+    "version": 2,
+    "schema": "schemas/v2/A2.json",
+    "observed_output_tokens_per_request_by_role": {
+      "A1": 1200,
+      "A2": 2400,
+      "A3": 1200
+    },
+    "quote_resolution": "unique_exact_match_in_exact_sanitized_source_no_normalization",
+    "raw_and_derived_separate": true,
+    "source_run": "runs/codex-diagnostic-six-v1",
+    "backend_generation_limit": false
+  },
+  "experiment": {
+    "kind": "final_test_150",
+    "seed": 20261125,
+    "sample_order": "sort opaque references then random.sample; no evidence filtering",
+    "budget_scope": "new final experiment only; historical pilot usage disclosed separately; all fresh A1 included; cumulative across resumes",
+    "maximum_observed_usage_updates": 1200,
+    "maximum_role_contexts": 900,
+    "maximum_role_attempts_per_case": 6,
+    "maximum_attempts_per_role": 2,
+    "automatic_transport_retries": 0,
+    "per_request_observed_output_thresholds": {
+      "A1": 1200,
+      "A2": 2400,
+      "A3": 1200
+    },
+    "unknown_inflight_usage": "fail closed pending reconciliation; never reset or reissue ambiguous dispatched attempt",
+    "preparation_authorizes_inference": false
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "type": "object",
+  "properties": {
+    "case_ref": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "answered",
+        "abstained"
+      ]
+    },
+    "predicted_fit": {
+      "anyOf": [
+        {
+          "type": "string",
+          "enum": [
+            "small",
+            "fit",
+            "large"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "rationale": {
+      "type": "string"
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "abstention_reason": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "case_ref",
+    "status",
+    "predicted_fit",
+    "evidence_refs",
+    "rationale",
+    "limitations",
+    "abstention_reason"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

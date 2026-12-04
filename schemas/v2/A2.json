@@ -1,0 +1,137 @@
+{
+  "type": "object",
+  "properties": {
+    "case_ref": {
+      "type": "string"
+    },
+    "bundle_ref": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "ok",
+        "insufficient_evidence"
+      ]
+    },
+    "review_signals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "review_ref": {
+            "type": "string"
+          },
+          "direction": {
+            "type": "string",
+            "enum": [
+              "small",
+              "fit",
+              "large",
+              "mixed",
+              "unclear"
+            ]
+          },
+          "size_context": {
+            "type": "string",
+            "enum": [
+              "selected_size",
+              "other_size",
+              "ambiguous"
+            ]
+          },
+          "applicability": {
+            "type": "string",
+            "enum": [
+              "supported",
+              "limited",
+              "unclear"
+            ]
+          },
+          "body_areas": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "overall",
+                "bust",
+                "waist",
+                "hips",
+                "shoulders",
+                "arms",
+                "length",
+                "unspecified"
+              ]
+            }
+          },
+          "spans": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "field": {
+                  "type": "string",
+                  "enum": [
+                    "review_text",
+                    "review_summary"
+                  ]
+                },
+                "quote": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "field",
+                "quote"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "limitations": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "review_ref",
+          "direction",
+          "size_context",
+          "applicability",
+          "body_areas",
+          "spans",
+          "limitations"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "contradictions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "summary": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "case_ref",
+    "bundle_ref",
+    "status",
+    "review_signals",
+    "contradictions",
+    "limitations",
+    "summary"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

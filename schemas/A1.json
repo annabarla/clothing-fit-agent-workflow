@@ -1,0 +1,105 @@
+{
+  "type": "object",
+  "properties": {
+    "case_ref": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "ok",
+        "insufficient_evidence"
+      ]
+    },
+    "bundle_ref": {
+      "type": "string"
+    },
+    "policy_ref": {
+      "type": "string"
+    },
+    "neighbour_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "candidate_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "neighbour_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "label_counts": {
+      "type": "object",
+      "properties": {
+        "small": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "fit": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "large": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "small",
+        "fit",
+        "large"
+      ],
+      "additionalProperties": false
+    },
+    "weighted_support": {
+      "type": "object",
+      "properties": {
+        "small": {
+          "type": "number",
+          "minimum": 0
+        },
+        "fit": {
+          "type": "number",
+          "minimum": 0
+        },
+        "large": {
+          "type": "number",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "small",
+        "fit",
+        "large"
+      ],
+      "additionalProperties": false
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "summary": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "case_ref",
+    "status",
+    "bundle_ref",
+    "policy_ref",
+    "neighbour_refs",
+    "candidate_count",
+    "neighbour_count",
+    "label_counts",
+    "weighted_support",
+    "limitations",
+    "summary"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}
